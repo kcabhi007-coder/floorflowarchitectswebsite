@@ -1,0 +1,670 @@
+<!DOCTYPE html>
+<!-- saved from url=(0047)file:///C:/Users/kcabh/Downloads/FloorFlow.html -->
+<html lang="en"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>FloorFlow Architects — Operational Excellence for MSMEs</title>
+<meta name="description" content="FloorFlow Architects helps MSMEs reduce costs, optimize manpower, improve production flow and implement digital transformation.">
+
+<link rel="preconnect" href="https://fonts.googleapis.com/">
+<link rel="preconnect" href="https://fonts.gstatic.com/" crossorigin="">
+<link href="./index_files/css2" rel="stylesheet">
+
+<script src="./index_files/saved_resource"></script>
+<script>
+  tailwind.config = {
+    theme: {
+      extend: {
+        fontFamily: { sans: ['Inter', 'system-ui', 'sans-serif'] },
+        colors: {
+          navy: '#0a1f44',
+          brandGreen: '#22c55e',
+          brandBlue: '#2563eb',
+        },
+      },
+    },
+  };
+</script>
+
+<style>
+  html { scroll-behavior: smooth; }
+  body { font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; -webkit-font-smoothing: antialiased; }
+
+  /* Continuous marquee */
+  @keyframes marquee-scroll {
+    0%   { transform: translateX(0); }
+    100% { transform: translateX(-50%); }
+  }
+  .marquee-track       { width: max-content; animation: marquee-scroll 35s linear infinite; }
+  .marquee-track-slow  { width: max-content; animation: marquee-scroll 45s linear infinite; }
+  .marquee-track:hover,
+  .marquee-track-slow:hover { animation-play-state: paused; }
+
+  .marquee-mask {
+    -webkit-mask-image: linear-gradient(to right, transparent 0, black 80px, black calc(100% - 80px), transparent 100%);
+            mask-image: linear-gradient(to right, transparent 0, black 80px, black calc(100% - 80px), transparent 100%);
+  }
+
+  /* Header shadow on scroll */
+  .header-scrolled { background: rgba(10, 31, 68, 0.95); backdrop-filter: blur(6px); box-shadow: 0 4px 20px rgba(0,0,0,0.15); }
+
+  /* Mobile menu */
+  .mobile-nav.hidden { display: none; }
+</style>
+<style>*, ::before, ::after{--tw-border-spacing-x:0;--tw-border-spacing-y:0;--tw-translate-x:0;--tw-translate-y:0;--tw-rotate:0;--tw-skew-x:0;--tw-skew-y:0;--tw-scale-x:1;--tw-scale-y:1;--tw-pan-x: ;--tw-pan-y: ;--tw-pinch-zoom: ;--tw-scroll-snap-strictness:proximity;--tw-gradient-from-position: ;--tw-gradient-via-position: ;--tw-gradient-to-position: ;--tw-ordinal: ;--tw-slashed-zero: ;--tw-numeric-figure: ;--tw-numeric-spacing: ;--tw-numeric-fraction: ;--tw-ring-inset: ;--tw-ring-offset-width:0px;--tw-ring-offset-color:#fff;--tw-ring-color:rgb(59 130 246 / 0.5);--tw-ring-offset-shadow:0 0 #0000;--tw-ring-shadow:0 0 #0000;--tw-shadow:0 0 #0000;--tw-shadow-colored:0 0 #0000;--tw-blur: ;--tw-brightness: ;--tw-contrast: ;--tw-grayscale: ;--tw-hue-rotate: ;--tw-invert: ;--tw-saturate: ;--tw-sepia: ;--tw-drop-shadow: ;--tw-backdrop-blur: ;--tw-backdrop-brightness: ;--tw-backdrop-contrast: ;--tw-backdrop-grayscale: ;--tw-backdrop-hue-rotate: ;--tw-backdrop-invert: ;--tw-backdrop-opacity: ;--tw-backdrop-saturate: ;--tw-backdrop-sepia: ;--tw-contain-size: ;--tw-contain-layout: ;--tw-contain-paint: ;--tw-contain-style: }::backdrop{--tw-border-spacing-x:0;--tw-border-spacing-y:0;--tw-translate-x:0;--tw-translate-y:0;--tw-rotate:0;--tw-skew-x:0;--tw-skew-y:0;--tw-scale-x:1;--tw-scale-y:1;--tw-pan-x: ;--tw-pan-y: ;--tw-pinch-zoom: ;--tw-scroll-snap-strictness:proximity;--tw-gradient-from-position: ;--tw-gradient-via-position: ;--tw-gradient-to-position: ;--tw-ordinal: ;--tw-slashed-zero: ;--tw-numeric-figure: ;--tw-numeric-spacing: ;--tw-numeric-fraction: ;--tw-ring-inset: ;--tw-ring-offset-width:0px;--tw-ring-offset-color:#fff;--tw-ring-color:rgb(59 130 246 / 0.5);--tw-ring-offset-shadow:0 0 #0000;--tw-ring-shadow:0 0 #0000;--tw-shadow:0 0 #0000;--tw-shadow-colored:0 0 #0000;--tw-blur: ;--tw-brightness: ;--tw-contrast: ;--tw-grayscale: ;--tw-hue-rotate: ;--tw-invert: ;--tw-saturate: ;--tw-sepia: ;--tw-drop-shadow: ;--tw-backdrop-blur: ;--tw-backdrop-brightness: ;--tw-backdrop-contrast: ;--tw-backdrop-grayscale: ;--tw-backdrop-hue-rotate: ;--tw-backdrop-invert: ;--tw-backdrop-opacity: ;--tw-backdrop-saturate: ;--tw-backdrop-sepia: ;--tw-contain-size: ;--tw-contain-layout: ;--tw-contain-paint: ;--tw-contain-style: }/* ! tailwindcss v3.4.17 | MIT License | https://tailwindcss.com */*,::after,::before{box-sizing:border-box;border-width:0;border-style:solid;border-color:#e5e7eb}::after,::before{--tw-content:''}:host,html{line-height:1.5;-webkit-text-size-adjust:100%;-moz-tab-size:4;tab-size:4;font-family:Inter, system-ui, sans-serif;font-feature-settings:normal;font-variation-settings:normal;-webkit-tap-highlight-color:transparent}body{margin:0;line-height:inherit}hr{height:0;color:inherit;border-top-width:1px}abbr:where([title]){-webkit-text-decoration:underline dotted;text-decoration:underline dotted}h1,h2,h3,h4,h5,h6{font-size:inherit;font-weight:inherit}a{color:inherit;text-decoration:inherit}b,strong{font-weight:bolder}code,kbd,pre,samp{font-family:ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;font-feature-settings:normal;font-variation-settings:normal;font-size:1em}small{font-size:80%}sub,sup{font-size:75%;line-height:0;position:relative;vertical-align:baseline}sub{bottom:-.25em}sup{top:-.5em}table{text-indent:0;border-color:inherit;border-collapse:collapse}button,input,optgroup,select,textarea{font-family:inherit;font-feature-settings:inherit;font-variation-settings:inherit;font-size:100%;font-weight:inherit;line-height:inherit;letter-spacing:inherit;color:inherit;margin:0;padding:0}button,select{text-transform:none}button,input:where([type=button]),input:where([type=reset]),input:where([type=submit]){-webkit-appearance:button;background-color:transparent;background-image:none}:-moz-focusring{outline:auto}:-moz-ui-invalid{box-shadow:none}progress{vertical-align:baseline}::-webkit-inner-spin-button,::-webkit-outer-spin-button{height:auto}[type=search]{-webkit-appearance:textfield;outline-offset:-2px}::-webkit-search-decoration{-webkit-appearance:none}::-webkit-file-upload-button{-webkit-appearance:button;font:inherit}summary{display:list-item}blockquote,dd,dl,figure,h1,h2,h3,h4,h5,h6,hr,p,pre{margin:0}fieldset{margin:0;padding:0}legend{padding:0}menu,ol,ul{list-style:none;margin:0;padding:0}dialog{padding:0}textarea{resize:vertical}input::placeholder,textarea::placeholder{opacity:1;color:#9ca3af}[role=button],button{cursor:pointer}:disabled{cursor:default}audio,canvas,embed,iframe,img,object,svg,video{display:block;vertical-align:middle}img,video{max-width:100%;height:auto}[hidden]:where(:not([hidden=until-found])){display:none}.fixed{position:fixed}.absolute{position:absolute}.relative{position:relative}.-inset-4{inset:-1rem}.inset-0{inset:0px}.left-0{left:0px}.right-0{right:0px}.top-0{top:0px}.-z-10{z-index:-10}.z-10{z-index:10}.z-50{z-index:50}.mx-auto{margin-left:auto;margin-right:auto}.mb-14{margin-bottom:3.5rem}.mb-3{margin-bottom:0.75rem}.mt-1{margin-top:0.25rem}.mt-10{margin-top:2.5rem}.mt-16{margin-top:4rem}.mt-2{margin-top:0.5rem}.mt-3{margin-top:0.75rem}.mt-4{margin-top:1rem}.mt-5{margin-top:1.25rem}.mt-6{margin-top:1.5rem}.mt-8{margin-top:2rem}.flex{display:flex}.inline-flex{display:inline-flex}.grid{display:grid}.hidden{display:none}.h-10{height:2.5rem}.h-11{height:2.75rem}.h-14{height:3.5rem}.h-4{height:1rem}.h-5{height:1.25rem}.h-6{height:1.5rem}.h-7{height:1.75rem}.h-\[400px\]{height:400px}.h-12{height:3rem}.min-h-\[48px\]{min-height:48px}.min-h-screen{min-height:100vh}.w-10{width:2.5rem}.w-11{width:2.75rem}.w-14{width:3.5rem}.w-4{width:1rem}.w-5{width:1.25rem}.w-6{width:1.5rem}.w-7{width:1.75rem}.w-full{width:100%}.w-12{width:3rem}.w-\[320px\]{width:320px}.max-w-2xl{max-width:42rem}.max-w-3xl{max-width:48rem}.max-w-7xl{max-width:80rem}.max-w-xl{max-width:36rem}.flex-1{flex:1 1 0%}.shrink-0{flex-shrink:0}.grid-cols-1{grid-template-columns:repeat(1, minmax(0, 1fr))}.grid-cols-2{grid-template-columns:repeat(2, minmax(0, 1fr))}.flex-col{flex-direction:column}.flex-wrap{flex-wrap:wrap}.items-start{align-items:flex-start}.items-center{align-items:center}.justify-center{justify-content:center}.justify-between{justify-content:space-between}.gap-12{gap:3rem}.gap-3{gap:0.75rem}.gap-4{gap:1rem}.gap-5{gap:1.25rem}.gap-6{gap:1.5rem}.gap-8{gap:2rem}.gap-x-10{column-gap:2.5rem}.gap-y-6{row-gap:1.5rem}.overflow-hidden{overflow:hidden}.whitespace-nowrap{white-space:nowrap}.rounded-2xl{border-radius:1rem}.rounded-full{border-radius:9999px}.rounded-lg{border-radius:0.5rem}.rounded-xl{border-radius:0.75rem}.border{border-width:1px}.border-2{border-width:2px}.border-t{border-top-width:1px}.border-brandGreen\/60{border-color:rgb(34 197 94 / 0.6)}.border-gray-100{--tw-border-opacity:1;border-color:rgb(243 244 246 / var(--tw-border-opacity, 1))}.border-white\/10{border-color:rgb(255 255 255 / 0.1)}.border-white\/30{border-color:rgb(255 255 255 / 0.3)}.bg-\[\#f5f7fb\]{--tw-bg-opacity:1;background-color:rgb(245 247 251 / var(--tw-bg-opacity, 1))}.bg-blue-50{--tw-bg-opacity:1;background-color:rgb(239 246 255 / var(--tw-bg-opacity, 1))}.bg-brandBlue{--tw-bg-opacity:1;background-color:rgb(37 99 235 / var(--tw-bg-opacity, 1))}.bg-brandGreen{--tw-bg-opacity:1;background-color:rgb(34 197 94 / var(--tw-bg-opacity, 1))}.bg-navy{--tw-bg-opacity:1;background-color:rgb(10 31 68 / var(--tw-bg-opacity, 1))}.bg-navy\/95{background-color:rgb(10 31 68 / 0.95)}.bg-white{--tw-bg-opacity:1;background-color:rgb(255 255 255 / var(--tw-bg-opacity, 1))}.bg-gradient-to-r{background-image:linear-gradient(to right, var(--tw-gradient-stops))}.from-navy\/95{--tw-gradient-from:rgb(10 31 68 / 0.95) var(--tw-gradient-from-position);--tw-gradient-to:rgb(10 31 68 / 0) var(--tw-gradient-to-position);--tw-gradient-stops:var(--tw-gradient-from), var(--tw-gradient-to)}.via-navy\/85{--tw-gradient-to:rgb(10 31 68 / 0)  var(--tw-gradient-to-position);--tw-gradient-stops:var(--tw-gradient-from), rgb(10 31 68 / 0.85) var(--tw-gradient-via-position), var(--tw-gradient-to)}.to-navy\/50{--tw-gradient-to:rgb(10 31 68 / 0.5) var(--tw-gradient-to-position)}.bg-cover{background-size:cover}.bg-center{background-position:center}.object-cover{object-fit:cover}.p-6{padding:1.5rem}.p-7{padding:1.75rem}.px-6{padding-left:1.5rem;padding-right:1.5rem}.px-7{padding-left:1.75rem;padding-right:1.75rem}.py-20{padding-top:5rem;padding-bottom:5rem}.py-4{padding-top:1rem;padding-bottom:1rem}.py-5{padding-top:1.25rem;padding-bottom:1.25rem}.pb-10{padding-bottom:2.5rem}.pb-16{padding-bottom:4rem}.pt-20{padding-top:5rem}.pt-24{padding-top:6rem}.pt-6{padding-top:1.5rem}.pt-4{padding-top:1rem}.text-center{text-align:center}.text-3xl{font-size:1.875rem;line-height:2.25rem}.text-4xl{font-size:2.25rem;line-height:2.5rem}.text-\[15px\]{font-size:15px}.text-base{font-size:1rem;line-height:1.5rem}.text-sm{font-size:0.875rem;line-height:1.25rem}.text-xl{font-size:1.25rem;line-height:1.75rem}.text-lg{font-size:1.125rem;line-height:1.75rem}.font-bold{font-weight:700}.font-medium{font-weight:500}.font-semibold{font-weight:600}.uppercase{text-transform:uppercase}.leading-relaxed{line-height:1.625}.leading-snug{line-height:1.375}.leading-tight{line-height:1.25}.tracking-tight{letter-spacing:-0.025em}.tracking-widest{letter-spacing:0.1em}.text-brandBlue{--tw-text-opacity:1;color:rgb(37 99 235 / var(--tw-text-opacity, 1))}.text-brandGreen{--tw-text-opacity:1;color:rgb(34 197 94 / var(--tw-text-opacity, 1))}.text-gray-600{--tw-text-opacity:1;color:rgb(75 85 99 / var(--tw-text-opacity, 1))}.text-navy{--tw-text-opacity:1;color:rgb(10 31 68 / var(--tw-text-opacity, 1))}.text-white{--tw-text-opacity:1;color:rgb(255 255 255 / var(--tw-text-opacity, 1))}.text-white\/60{color:rgb(255 255 255 / 0.6)}.text-white\/70{color:rgb(255 255 255 / 0.7)}.text-white\/80{color:rgb(255 255 255 / 0.8)}.text-white\/85{color:rgb(255 255 255 / 0.85)}.text-white\/90{color:rgb(255 255 255 / 0.9)}.text-gray-700{--tw-text-opacity:1;color:rgb(55 65 81 / var(--tw-text-opacity, 1))}.shadow-lg{--tw-shadow:0 10px 15px -3px rgb(0 0 0 / 0.1), 0 4px 6px -4px rgb(0 0 0 / 0.1);--tw-shadow-colored:0 10px 15px -3px var(--tw-shadow-color), 0 4px 6px -4px var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)}.shadow-sm{--tw-shadow:0 1px 2px 0 rgb(0 0 0 / 0.05);--tw-shadow-colored:0 1px 2px 0 var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)}.shadow-xl{--tw-shadow:0 20px 25px -5px rgb(0 0 0 / 0.1), 0 8px 10px -6px rgb(0 0 0 / 0.1);--tw-shadow-colored:0 20px 25px -5px var(--tw-shadow-color), 0 8px 10px -6px var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)}.backdrop-blur{--tw-backdrop-blur:blur(8px);-webkit-backdrop-filter:var(--tw-backdrop-blur) var(--tw-backdrop-brightness) var(--tw-backdrop-contrast) var(--tw-backdrop-grayscale) var(--tw-backdrop-hue-rotate) var(--tw-backdrop-invert) var(--tw-backdrop-opacity) var(--tw-backdrop-saturate) var(--tw-backdrop-sepia);backdrop-filter:var(--tw-backdrop-blur) var(--tw-backdrop-brightness) var(--tw-backdrop-contrast) var(--tw-backdrop-grayscale) var(--tw-backdrop-hue-rotate) var(--tw-backdrop-invert) var(--tw-backdrop-opacity) var(--tw-backdrop-saturate) var(--tw-backdrop-sepia)}.transition-all{transition-property:all;transition-timing-function:cubic-bezier(0.4, 0, 0.2, 1);transition-duration:150ms}.transition-colors{transition-property:color, background-color, border-color, fill, stroke, -webkit-text-decoration-color;transition-property:color, background-color, border-color, text-decoration-color, fill, stroke;transition-property:color, background-color, border-color, text-decoration-color, fill, stroke, -webkit-text-decoration-color;transition-timing-function:cubic-bezier(0.4, 0, 0.2, 1);transition-duration:150ms}.transition-opacity{transition-property:opacity;transition-timing-function:cubic-bezier(0.4, 0, 0.2, 1);transition-duration:150ms}.duration-200{transition-duration:200ms}.duration-300{transition-duration:300ms}.hover\:-translate-y-0\.5:hover{--tw-translate-y:-0.125rem;transform:translate(var(--tw-translate-x), var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y))}.hover\:-translate-y-1:hover{--tw-translate-y:-0.25rem;transform:translate(var(--tw-translate-x), var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y))}.hover\:bg-\[\#1d4ed8\]:hover{--tw-bg-opacity:1;background-color:rgb(29 78 216 / var(--tw-bg-opacity, 1))}.hover\:bg-\[\#1ea34e\]:hover{--tw-bg-opacity:1;background-color:rgb(30 163 78 / var(--tw-bg-opacity, 1))}.hover\:text-brandGreen:hover{--tw-text-opacity:1;color:rgb(34 197 94 / var(--tw-text-opacity, 1))}.hover\:opacity-80:hover{opacity:0.8}.hover\:shadow-xl:hover{--tw-shadow:0 20px 25px -5px rgb(0 0 0 / 0.1), 0 8px 10px -6px rgb(0 0 0 / 0.1);--tw-shadow-colored:0 20px 25px -5px var(--tw-shadow-color), 0 8px 10px -6px var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)}.group:hover .group-hover\:bg-blue-100{--tw-bg-opacity:1;background-color:rgb(219 234 254 / var(--tw-bg-opacity, 1))}@media (min-width: 640px){.sm\:w-\[360px\]{width:360px}.sm\:w-\[380px\]{width:380px}.sm\:grid-cols-2{grid-template-columns:repeat(2, minmax(0, 1fr))}.sm\:grid-cols-4{grid-template-columns:repeat(4, minmax(0, 1fr))}.sm\:flex-row{flex-direction:row}.sm\:text-5xl{font-size:3rem;line-height:1}}@media (min-width: 1024px){.lg\:flex{display:flex}.lg\:hidden{display:none}.lg\:h-\[460px\]{height:460px}.lg\:grid-cols-2{grid-template-columns:repeat(2, minmax(0, 1fr))}.lg\:grid-cols-5{grid-template-columns:repeat(5, minmax(0, 1fr))}.lg\:gap-16{gap:4rem}.lg\:px-10{padding-left:2.5rem;padding-right:2.5rem}.lg\:py-24{padding-top:6rem;padding-bottom:6rem}.lg\:pt-12{padding-top:3rem}.lg\:text-2xl{font-size:1.5rem;line-height:2rem}.lg\:text-4xl{font-size:2.25rem;line-height:2.5rem}.lg\:text-6xl{font-size:3.75rem;line-height:1}.lg\:text-base{font-size:1rem;line-height:1.5rem}.lg\:text-lg{font-size:1.125rem;line-height:1.75rem}}</style><style>*, ::before, ::after{--tw-border-spacing-x:0;--tw-border-spacing-y:0;--tw-translate-x:0;--tw-translate-y:0;--tw-rotate:0;--tw-skew-x:0;--tw-skew-y:0;--tw-scale-x:1;--tw-scale-y:1;--tw-pan-x: ;--tw-pan-y: ;--tw-pinch-zoom: ;--tw-scroll-snap-strictness:proximity;--tw-gradient-from-position: ;--tw-gradient-via-position: ;--tw-gradient-to-position: ;--tw-ordinal: ;--tw-slashed-zero: ;--tw-numeric-figure: ;--tw-numeric-spacing: ;--tw-numeric-fraction: ;--tw-ring-inset: ;--tw-ring-offset-width:0px;--tw-ring-offset-color:#fff;--tw-ring-color:rgb(59 130 246 / 0.5);--tw-ring-offset-shadow:0 0 #0000;--tw-ring-shadow:0 0 #0000;--tw-shadow:0 0 #0000;--tw-shadow-colored:0 0 #0000;--tw-blur: ;--tw-brightness: ;--tw-contrast: ;--tw-grayscale: ;--tw-hue-rotate: ;--tw-invert: ;--tw-saturate: ;--tw-sepia: ;--tw-drop-shadow: ;--tw-backdrop-blur: ;--tw-backdrop-brightness: ;--tw-backdrop-contrast: ;--tw-backdrop-grayscale: ;--tw-backdrop-hue-rotate: ;--tw-backdrop-invert: ;--tw-backdrop-opacity: ;--tw-backdrop-saturate: ;--tw-backdrop-sepia: ;--tw-contain-size: ;--tw-contain-layout: ;--tw-contain-paint: ;--tw-contain-style: }::backdrop{--tw-border-spacing-x:0;--tw-border-spacing-y:0;--tw-translate-x:0;--tw-translate-y:0;--tw-rotate:0;--tw-skew-x:0;--tw-skew-y:0;--tw-scale-x:1;--tw-scale-y:1;--tw-pan-x: ;--tw-pan-y: ;--tw-pinch-zoom: ;--tw-scroll-snap-strictness:proximity;--tw-gradient-from-position: ;--tw-gradient-via-position: ;--tw-gradient-to-position: ;--tw-ordinal: ;--tw-slashed-zero: ;--tw-numeric-figure: ;--tw-numeric-spacing: ;--tw-numeric-fraction: ;--tw-ring-inset: ;--tw-ring-offset-width:0px;--tw-ring-offset-color:#fff;--tw-ring-color:rgb(59 130 246 / 0.5);--tw-ring-offset-shadow:0 0 #0000;--tw-ring-shadow:0 0 #0000;--tw-shadow:0 0 #0000;--tw-shadow-colored:0 0 #0000;--tw-blur: ;--tw-brightness: ;--tw-contrast: ;--tw-grayscale: ;--tw-hue-rotate: ;--tw-invert: ;--tw-saturate: ;--tw-sepia: ;--tw-drop-shadow: ;--tw-backdrop-blur: ;--tw-backdrop-brightness: ;--tw-backdrop-contrast: ;--tw-backdrop-grayscale: ;--tw-backdrop-hue-rotate: ;--tw-backdrop-invert: ;--tw-backdrop-opacity: ;--tw-backdrop-saturate: ;--tw-backdrop-sepia: ;--tw-contain-size: ;--tw-contain-layout: ;--tw-contain-paint: ;--tw-contain-style: }/* ! tailwindcss v3.4.17 | MIT License | https://tailwindcss.com */*,::after,::before{box-sizing:border-box;border-width:0;border-style:solid;border-color:#e5e7eb}::after,::before{--tw-content:''}:host,html{line-height:1.5;-webkit-text-size-adjust:100%;-moz-tab-size:4;tab-size:4;font-family:Inter, system-ui, sans-serif;font-feature-settings:normal;font-variation-settings:normal;-webkit-tap-highlight-color:transparent}body{margin:0;line-height:inherit}hr{height:0;color:inherit;border-top-width:1px}abbr:where([title]){-webkit-text-decoration:underline dotted;text-decoration:underline dotted}h1,h2,h3,h4,h5,h6{font-size:inherit;font-weight:inherit}a{color:inherit;text-decoration:inherit}b,strong{font-weight:bolder}code,kbd,pre,samp{font-family:ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;font-feature-settings:normal;font-variation-settings:normal;font-size:1em}small{font-size:80%}sub,sup{font-size:75%;line-height:0;position:relative;vertical-align:baseline}sub{bottom:-.25em}sup{top:-.5em}table{text-indent:0;border-color:inherit;border-collapse:collapse}button,input,optgroup,select,textarea{font-family:inherit;font-feature-settings:inherit;font-variation-settings:inherit;font-size:100%;font-weight:inherit;line-height:inherit;letter-spacing:inherit;color:inherit;margin:0;padding:0}button,select{text-transform:none}button,input:where([type=button]),input:where([type=reset]),input:where([type=submit]){-webkit-appearance:button;background-color:transparent;background-image:none}:-moz-focusring{outline:auto}:-moz-ui-invalid{box-shadow:none}progress{vertical-align:baseline}::-webkit-inner-spin-button,::-webkit-outer-spin-button{height:auto}[type=search]{-webkit-appearance:textfield;outline-offset:-2px}::-webkit-search-decoration{-webkit-appearance:none}::-webkit-file-upload-button{-webkit-appearance:button;font:inherit}summary{display:list-item}blockquote,dd,dl,figure,h1,h2,h3,h4,h5,h6,hr,p,pre{margin:0}fieldset{margin:0;padding:0}legend{padding:0}menu,ol,ul{list-style:none;margin:0;padding:0}dialog{padding:0}textarea{resize:vertical}input::placeholder,textarea::placeholder{opacity:1;color:#9ca3af}[role=button],button{cursor:pointer}:disabled{cursor:default}audio,canvas,embed,iframe,img,object,svg,video{display:block;vertical-align:middle}img,video{max-width:100%;height:auto}[hidden]:where(:not([hidden=until-found])){display:none}.fixed{position:fixed}.absolute{position:absolute}.relative{position:relative}.-inset-4{inset:-1rem}.inset-0{inset:0px}.left-0{left:0px}.right-0{right:0px}.top-0{top:0px}.-z-10{z-index:-10}.z-10{z-index:10}.z-50{z-index:50}.mx-auto{margin-left:auto;margin-right:auto}.mb-14{margin-bottom:3.5rem}.mb-3{margin-bottom:0.75rem}.mt-1{margin-top:0.25rem}.mt-10{margin-top:2.5rem}.mt-16{margin-top:4rem}.mt-2{margin-top:0.5rem}.mt-3{margin-top:0.75rem}.mt-4{margin-top:1rem}.mt-5{margin-top:1.25rem}.mt-6{margin-top:1.5rem}.mt-8{margin-top:2rem}.flex{display:flex}.inline-flex{display:inline-flex}.grid{display:grid}.hidden{display:none}.h-10{height:2.5rem}.h-11{height:2.75rem}.h-12{height:3rem}.h-14{height:3.5rem}.h-4{height:1rem}.h-5{height:1.25rem}.h-6{height:1.5rem}.h-7{height:1.75rem}.h-\[400px\]{height:400px}.min-h-\[48px\]{min-height:48px}.min-h-screen{min-height:100vh}.w-10{width:2.5rem}.w-11{width:2.75rem}.w-12{width:3rem}.w-14{width:3.5rem}.w-4{width:1rem}.w-5{width:1.25rem}.w-6{width:1.5rem}.w-7{width:1.75rem}.w-\[320px\]{width:320px}.w-full{width:100%}.max-w-2xl{max-width:42rem}.max-w-3xl{max-width:48rem}.max-w-7xl{max-width:80rem}.max-w-xl{max-width:36rem}.flex-1{flex:1 1 0%}.shrink-0{flex-shrink:0}.grid-cols-1{grid-template-columns:repeat(1, minmax(0, 1fr))}.grid-cols-2{grid-template-columns:repeat(2, minmax(0, 1fr))}.flex-col{flex-direction:column}.flex-wrap{flex-wrap:wrap}.items-start{align-items:flex-start}.items-center{align-items:center}.justify-center{justify-content:center}.justify-between{justify-content:space-between}.gap-12{gap:3rem}.gap-3{gap:0.75rem}.gap-4{gap:1rem}.gap-5{gap:1.25rem}.gap-6{gap:1.5rem}.gap-8{gap:2rem}.gap-x-10{column-gap:2.5rem}.gap-y-6{row-gap:1.5rem}.overflow-hidden{overflow:hidden}.whitespace-nowrap{white-space:nowrap}.rounded-2xl{border-radius:1rem}.rounded-full{border-radius:9999px}.rounded-lg{border-radius:0.5rem}.rounded-xl{border-radius:0.75rem}.border{border-width:1px}.border-2{border-width:2px}.border-t{border-top-width:1px}.border-brandGreen\/60{border-color:rgb(34 197 94 / 0.6)}.border-gray-100{--tw-border-opacity:1;border-color:rgb(243 244 246 / var(--tw-border-opacity, 1))}.border-white\/10{border-color:rgb(255 255 255 / 0.1)}.border-white\/30{border-color:rgb(255 255 255 / 0.3)}.bg-\[\#f5f7fb\]{--tw-bg-opacity:1;background-color:rgb(245 247 251 / var(--tw-bg-opacity, 1))}.bg-blue-50{--tw-bg-opacity:1;background-color:rgb(239 246 255 / var(--tw-bg-opacity, 1))}.bg-brandBlue{--tw-bg-opacity:1;background-color:rgb(37 99 235 / var(--tw-bg-opacity, 1))}.bg-brandGreen{--tw-bg-opacity:1;background-color:rgb(34 197 94 / var(--tw-bg-opacity, 1))}.bg-navy{--tw-bg-opacity:1;background-color:rgb(10 31 68 / var(--tw-bg-opacity, 1))}.bg-navy\/95{background-color:rgb(10 31 68 / 0.95)}.bg-white{--tw-bg-opacity:1;background-color:rgb(255 255 255 / var(--tw-bg-opacity, 1))}.bg-gradient-to-r{background-image:linear-gradient(to right, var(--tw-gradient-stops))}.from-navy\/95{--tw-gradient-from:rgb(10 31 68 / 0.95) var(--tw-gradient-from-position);--tw-gradient-to:rgb(10 31 68 / 0) var(--tw-gradient-to-position);--tw-gradient-stops:var(--tw-gradient-from), var(--tw-gradient-to)}.via-navy\/85{--tw-gradient-to:rgb(10 31 68 / 0)  var(--tw-gradient-to-position);--tw-gradient-stops:var(--tw-gradient-from), rgb(10 31 68 / 0.85) var(--tw-gradient-via-position), var(--tw-gradient-to)}.to-navy\/50{--tw-gradient-to:rgb(10 31 68 / 0.5) var(--tw-gradient-to-position)}.bg-cover{background-size:cover}.bg-center{background-position:center}.object-cover{object-fit:cover}.p-6{padding:1.5rem}.p-7{padding:1.75rem}.px-6{padding-left:1.5rem;padding-right:1.5rem}.px-7{padding-left:1.75rem;padding-right:1.75rem}.py-20{padding-top:5rem;padding-bottom:5rem}.py-4{padding-top:1rem;padding-bottom:1rem}.py-5{padding-top:1.25rem;padding-bottom:1.25rem}.pb-10{padding-bottom:2.5rem}.pb-16{padding-bottom:4rem}.pt-20{padding-top:5rem}.pt-24{padding-top:6rem}.pt-4{padding-top:1rem}.pt-6{padding-top:1.5rem}.text-center{text-align:center}.text-3xl{font-size:1.875rem;line-height:2.25rem}.text-4xl{font-size:2.25rem;line-height:2.5rem}.text-\[15px\]{font-size:15px}.text-base{font-size:1rem;line-height:1.5rem}.text-lg{font-size:1.125rem;line-height:1.75rem}.text-sm{font-size:0.875rem;line-height:1.25rem}.text-xl{font-size:1.25rem;line-height:1.75rem}.font-bold{font-weight:700}.font-medium{font-weight:500}.font-semibold{font-weight:600}.uppercase{text-transform:uppercase}.leading-relaxed{line-height:1.625}.leading-snug{line-height:1.375}.leading-tight{line-height:1.25}.tracking-tight{letter-spacing:-0.025em}.tracking-widest{letter-spacing:0.1em}.text-brandBlue{--tw-text-opacity:1;color:rgb(37 99 235 / var(--tw-text-opacity, 1))}.text-brandGreen{--tw-text-opacity:1;color:rgb(34 197 94 / var(--tw-text-opacity, 1))}.text-gray-600{--tw-text-opacity:1;color:rgb(75 85 99 / var(--tw-text-opacity, 1))}.text-gray-700{--tw-text-opacity:1;color:rgb(55 65 81 / var(--tw-text-opacity, 1))}.text-navy{--tw-text-opacity:1;color:rgb(10 31 68 / var(--tw-text-opacity, 1))}.text-white{--tw-text-opacity:1;color:rgb(255 255 255 / var(--tw-text-opacity, 1))}.text-white\/60{color:rgb(255 255 255 / 0.6)}.text-white\/70{color:rgb(255 255 255 / 0.7)}.text-white\/80{color:rgb(255 255 255 / 0.8)}.text-white\/85{color:rgb(255 255 255 / 0.85)}.text-white\/90{color:rgb(255 255 255 / 0.9)}.shadow-lg{--tw-shadow:0 10px 15px -3px rgb(0 0 0 / 0.1), 0 4px 6px -4px rgb(0 0 0 / 0.1);--tw-shadow-colored:0 10px 15px -3px var(--tw-shadow-color), 0 4px 6px -4px var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)}.shadow-sm{--tw-shadow:0 1px 2px 0 rgb(0 0 0 / 0.05);--tw-shadow-colored:0 1px 2px 0 var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)}.shadow-xl{--tw-shadow:0 20px 25px -5px rgb(0 0 0 / 0.1), 0 8px 10px -6px rgb(0 0 0 / 0.1);--tw-shadow-colored:0 20px 25px -5px var(--tw-shadow-color), 0 8px 10px -6px var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)}.backdrop-blur{--tw-backdrop-blur:blur(8px);-webkit-backdrop-filter:var(--tw-backdrop-blur) var(--tw-backdrop-brightness) var(--tw-backdrop-contrast) var(--tw-backdrop-grayscale) var(--tw-backdrop-hue-rotate) var(--tw-backdrop-invert) var(--tw-backdrop-opacity) var(--tw-backdrop-saturate) var(--tw-backdrop-sepia);backdrop-filter:var(--tw-backdrop-blur) var(--tw-backdrop-brightness) var(--tw-backdrop-contrast) var(--tw-backdrop-grayscale) var(--tw-backdrop-hue-rotate) var(--tw-backdrop-invert) var(--tw-backdrop-opacity) var(--tw-backdrop-saturate) var(--tw-backdrop-sepia)}.transition-all{transition-property:all;transition-timing-function:cubic-bezier(0.4, 0, 0.2, 1);transition-duration:150ms}.transition-colors{transition-property:color, background-color, border-color, fill, stroke, -webkit-text-decoration-color;transition-property:color, background-color, border-color, text-decoration-color, fill, stroke;transition-property:color, background-color, border-color, text-decoration-color, fill, stroke, -webkit-text-decoration-color;transition-timing-function:cubic-bezier(0.4, 0, 0.2, 1);transition-duration:150ms}.transition-opacity{transition-property:opacity;transition-timing-function:cubic-bezier(0.4, 0, 0.2, 1);transition-duration:150ms}.duration-200{transition-duration:200ms}.duration-300{transition-duration:300ms}.hover\:-translate-y-0\.5:hover{--tw-translate-y:-0.125rem;transform:translate(var(--tw-translate-x), var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y))}.hover\:-translate-y-1:hover{--tw-translate-y:-0.25rem;transform:translate(var(--tw-translate-x), var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y))}.hover\:bg-\[\#1d4ed8\]:hover{--tw-bg-opacity:1;background-color:rgb(29 78 216 / var(--tw-bg-opacity, 1))}.hover\:bg-\[\#1ea34e\]:hover{--tw-bg-opacity:1;background-color:rgb(30 163 78 / var(--tw-bg-opacity, 1))}.hover\:text-brandGreen:hover{--tw-text-opacity:1;color:rgb(34 197 94 / var(--tw-text-opacity, 1))}.hover\:opacity-80:hover{opacity:0.8}.hover\:shadow-xl:hover{--tw-shadow:0 20px 25px -5px rgb(0 0 0 / 0.1), 0 8px 10px -6px rgb(0 0 0 / 0.1);--tw-shadow-colored:0 20px 25px -5px var(--tw-shadow-color), 0 8px 10px -6px var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)}.group:hover .group-hover\:bg-blue-100{--tw-bg-opacity:1;background-color:rgb(219 234 254 / var(--tw-bg-opacity, 1))}@media (min-width: 640px){.sm\:w-\[360px\]{width:360px}.sm\:w-\[380px\]{width:380px}.sm\:grid-cols-2{grid-template-columns:repeat(2, minmax(0, 1fr))}.sm\:grid-cols-4{grid-template-columns:repeat(4, minmax(0, 1fr))}.sm\:flex-row{flex-direction:row}.sm\:text-5xl{font-size:3rem;line-height:1}}@media (min-width: 1024px){.lg\:flex{display:flex}.lg\:hidden{display:none}.lg\:h-\[460px\]{height:460px}.lg\:grid-cols-2{grid-template-columns:repeat(2, minmax(0, 1fr))}.lg\:grid-cols-5{grid-template-columns:repeat(5, minmax(0, 1fr))}.lg\:gap-16{gap:4rem}.lg\:px-10{padding-left:2.5rem;padding-right:2.5rem}.lg\:py-24{padding-top:6rem;padding-bottom:6rem}.lg\:pt-12{padding-top:3rem}.lg\:text-2xl{font-size:1.5rem;line-height:2rem}.lg\:text-4xl{font-size:2.25rem;line-height:2.5rem}.lg\:text-6xl{font-size:3.75rem;line-height:1}.lg\:text-base{font-size:1rem;line-height:1.5rem}.lg\:text-lg{font-size:1.125rem;line-height:1.75rem}}</style></head>
+
+<body class="bg-white text-navy">
+
+<!-- HEADER -->
+<header id="site-header" class="fixed top-0 left-0 right-0 z-50 transition-all duration-300">
+  <div class="max-w-7xl mx-auto px-6 lg:px-10 py-5 flex items-center justify-between">
+    <a href="https://image-to-html-22.preview.emergentagent.com/floorflow.html#home" class="text-white font-bold text-xl lg:text-2xl tracking-tight">FloorFlow Architects</a>
+
+    <nav class="hidden lg:flex items-center gap-8">
+      <a href="https://image-to-html-22.preview.emergentagent.com/floorflow.html#home" class="text-white/90 hover:text-brandGreen text-[15px] font-medium transition-colors">Home</a>
+      <a href="https://image-to-html-22.preview.emergentagent.com/floorflow.html#about" class="text-white/90 hover:text-brandGreen text-[15px] font-medium transition-colors">About</a>
+      <a href="https://image-to-html-22.preview.emergentagent.com/floorflow.html#services" class="text-white/90 hover:text-brandGreen text-[15px] font-medium transition-colors">Services</a>
+      <a href="https://image-to-html-22.preview.emergentagent.com/floorflow.html#case-studies" class="text-white/90 hover:text-brandGreen text-[15px] font-medium transition-colors">Case Studies</a>
+      <a href="https://image-to-html-22.preview.emergentagent.com/floorflow.html#reviews" class="text-white/90 hover:text-brandGreen text-[15px] font-medium transition-colors">Reviews</a>
+      <a href="https://image-to-html-22.preview.emergentagent.com/floorflow.html#connect" class="text-white/90 hover:text-brandGreen text-[15px] font-medium transition-colors">Connect</a>
+    </nav>
+
+    <button id="menu-toggle" class="lg:hidden text-white" aria-label="Toggle menu">
+      <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="menu" aria-hidden="true" class="lucide lucide-menu w-6 h-6"><path d="M4 5h16"></path><path d="M4 12h16"></path><path d="M4 19h16"></path></svg>
+    </button>
+  </div>
+
+  <div id="mobile-nav" class="mobile-nav hidden lg:hidden bg-navy/95 backdrop-blur border-t border-white/10">
+    <nav class="flex flex-col px-6 py-4 gap-4">
+      <a href="https://image-to-html-22.preview.emergentagent.com/floorflow.html#home" class="mobile-link text-white/90 text-base font-medium">Home</a>
+      <a href="https://image-to-html-22.preview.emergentagent.com/floorflow.html#about" class="mobile-link text-white/90 text-base font-medium">About</a>
+      <a href="https://image-to-html-22.preview.emergentagent.com/floorflow.html#services" class="mobile-link text-white/90 text-base font-medium">Services</a>
+      <a href="https://image-to-html-22.preview.emergentagent.com/floorflow.html#case-studies" class="mobile-link text-white/90 text-base font-medium">Case Studies</a>
+      <a href="https://image-to-html-22.preview.emergentagent.com/floorflow.html#reviews" class="mobile-link text-white/90 text-base font-medium">Reviews</a>
+      <a href="https://image-to-html-22.preview.emergentagent.com/floorflow.html#connect" class="mobile-link text-white/90 text-base font-medium">Connect</a>
+    </nav>
+  </div>
+</header>
+
+<!-- HERO -->
+<section id="home" class="relative min-h-screen flex items-center pt-24 pb-16 overflow-hidden">
+  <div class="absolute inset-0 bg-cover bg-center" style="background-image:url(&#39;https://images.unsplash.com/photo-1717386255767-52643970d483?crop=entropy&amp;cs=srgb&amp;fm=jpg&amp;w=1920&amp;q=80&#39;)"></div>
+  <div class="absolute inset-0 bg-gradient-to-r from-navy/95 via-navy/85 to-navy/50"></div>
+
+  <div class="relative z-10 max-w-7xl mx-auto px-6 lg:px-10 w-full">
+    <div class="max-w-3xl">
+      <h1 class="text-white font-bold leading-tight text-4xl sm:text-5xl lg:text-6xl tracking-tight">
+        Transforming MSME Manufacturing Operations Through
+        <span class="text-brandGreen">Operational Excellence &amp; Lean Thinking</span>
+      </h1>
+
+      <p class="text-white/85 text-base lg:text-lg mt-6 max-w-2xl leading-relaxed">
+        We help manufacturing businesses reduce operational costs, optimize manpower, improve production flow, and implement practical digital transformation systems.
+      </p>
+
+      <div class="flex flex-wrap gap-x-10 gap-y-6 mt-10">
+        <div class="flex flex-col items-center text-center">
+          <div class="w-14 h-14 flex items-center justify-center rounded-lg border-2 border-brandGreen/60">
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="trending-down" aria-hidden="true" class="lucide lucide-trending-down w-7 h-7 text-brandGreen"><path d="M16 17h6v-6"></path><path d="m22 17-8.5-8.5-5 5L2 7"></path></svg>
+          </div>
+          <span class="text-white text-sm mt-2 font-medium whitespace-nowrap">Reduce Costs</span>
+        </div>
+        <div class="flex flex-col items-center text-center">
+          <div class="w-14 h-14 flex items-center justify-center rounded-lg border-2 border-brandGreen/60">
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="users" aria-hidden="true" class="lucide lucide-users w-7 h-7 text-brandGreen"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"></path><path d="M16 3.128a4 4 0 0 1 0 7.744"></path><path d="M22 21v-2a4 4 0 0 0-3-3.87"></path><circle cx="9" cy="7" r="4"></circle></svg>
+          </div>
+          <span class="text-white text-sm mt-2 font-medium whitespace-nowrap">Optimize Manpower</span>
+        </div>
+        <div class="flex flex-col items-center text-center">
+          <div class="w-14 h-14 flex items-center justify-center rounded-lg border-2 border-brandGreen/60">
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="git-branch" aria-hidden="true" class="lucide lucide-git-branch w-7 h-7 text-brandGreen"><path d="M15 6a9 9 0 0 0-9 9V3"></path><circle cx="18" cy="6" r="3"></circle><circle cx="6" cy="18" r="3"></circle></svg>
+          </div>
+          <span class="text-white text-sm mt-2 font-medium whitespace-nowrap">Improve Flow</span>
+        </div>
+        <div class="flex flex-col items-center text-center">
+          <div class="w-14 h-14 flex items-center justify-center rounded-lg border-2 border-brandGreen/60">
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="cpu" aria-hidden="true" class="lucide lucide-cpu w-7 h-7 text-brandGreen"><path d="M12 20v2"></path><path d="M12 2v2"></path><path d="M17 20v2"></path><path d="M17 2v2"></path><path d="M2 12h2"></path><path d="M2 17h2"></path><path d="M2 7h2"></path><path d="M20 12h2"></path><path d="M20 17h2"></path><path d="M20 7h2"></path><path d="M7 20v2"></path><path d="M7 2v2"></path><rect x="4" y="4" width="16" height="16" rx="2"></rect><rect x="8" y="8" width="8" height="8" rx="1"></rect></svg>
+          </div>
+          <span class="text-white text-sm mt-2 font-medium whitespace-nowrap">Digital Transformation</span>
+        </div>
+      </div>
+
+      <a href="https://wa.me/919035753007" target="_blank" rel="noopener" class="inline-flex items-center gap-3 mt-10 bg-brandGreen hover:bg-[#1ea34e] text-white px-7 py-4 rounded-full font-semibold text-base shadow-lg transition-all duration-200 hover:-translate-y-0.5">
+        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="message-circle" aria-hidden="true" class="lucide lucide-message-circle w-5 h-5"><path d="M2.992 16.342a2 2 0 0 1 .094 1.167l-1.065 3.29a1 1 0 0 0 1.236 1.168l3.413-.998a2 2 0 0 1 1.099.092 10 10 0 1 0-4.777-4.719"></path></svg>
+        Connect on WhatsApp
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section id="about" class="py-20 lg:py-24 bg-white">
+  <div class="max-w-7xl mx-auto px-6 lg:px-10">
+    <div class="grid lg:grid-cols-2 gap-12 lg:gap-16 items-center">
+      <div>
+        <p class="text-brandGreen font-semibold tracking-widest text-sm uppercase mb-3">About Us</p>
+        <h2 class="text-navy text-3xl lg:text-4xl font-bold leading-tight">Driving Operational Excellence for Manufacturing MSMEs</h2>
+
+        <p class="text-gray-600 text-[15px] lg:text-base leading-relaxed mt-6">
+          FloorFlow Architects is a manufacturing and operations consulting firm focused on helping MSMEs improve efficiency through Lean Manufacturing and process optimization.
+        </p>
+        <p class="text-gray-600 text-[15px] lg:text-base leading-relaxed mt-4">
+          We specialize in identifying bottlenecks, eliminating waste, improving production flow, and implementing scalable systems that enhance productivity and profitability.
+        </p>
+
+        <div class="grid grid-cols-2 sm:grid-cols-4 gap-6 mt-10">
+          <div class="flex flex-col items-center text-center">
+            <div class="w-14 h-14 flex items-center justify-center rounded-full bg-blue-50">
+              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="factory" aria-hidden="true" class="lucide lucide-factory w-6 h-6 text-brandBlue"><path d="M12 16h.01"></path><path d="M16 16h.01"></path><path d="M3 19a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V8.5a.5.5 0 0 0-.769-.422l-4.462 2.844A.5.5 0 0 1 15 10.5v-2a.5.5 0 0 0-.769-.422L9.77 10.922A.5.5 0 0 1 9 10.5V5a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2z"></path><path d="M8 16h.01"></path></svg>
+            </div>
+            <p class="text-navy font-semibold text-sm mt-3 leading-snug">Shopfloor<br>Expertise</p>
+          </div>
+          <div class="flex flex-col items-center text-center">
+            <div class="w-14 h-14 flex items-center justify-center rounded-full bg-blue-50">
+              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="lightbulb" aria-hidden="true" class="lucide lucide-lightbulb w-6 h-6 text-brandBlue"><path d="M15 14c.2-1 .7-1.7 1.5-2.5 1-.9 1.5-2.2 1.5-3.5A6 6 0 0 0 6 8c0 1 .2 2.2 1.5 3.5.7.7 1.3 1.5 1.5 2.5"></path><path d="M9 18h6"></path><path d="M10 22h4"></path></svg>
+            </div>
+            <p class="text-navy font-semibold text-sm mt-3 leading-snug">Lean &amp;<br>Kaizen Driven</p>
+          </div>
+          <div class="flex flex-col items-center text-center">
+            <div class="w-14 h-14 flex items-center justify-center rounded-full bg-blue-50">
+              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="bar-chart-3" aria-hidden="true" class="lucide lucide-bar-chart-3 w-6 h-6 text-brandBlue"><path d="M3 3v16a2 2 0 0 0 2 2h16"></path><path d="M18 17V9"></path><path d="M13 17V5"></path><path d="M8 17v-3"></path></svg>
+            </div>
+            <p class="text-navy font-semibold text-sm mt-3 leading-snug">Data-Backed<br>Approach</p>
+          </div>
+          <div class="flex flex-col items-center text-center">
+            <div class="w-14 h-14 flex items-center justify-center rounded-full bg-blue-50">
+              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="smile" aria-hidden="true" class="lucide lucide-smile w-6 h-6 text-brandBlue"><circle cx="12" cy="12" r="10"></circle><path d="M8 14s1.5 2 4 2 4-2 4-2"></path><line x1="9" x2="9.01" y1="9" y2="9"></line><line x1="15" x2="15.01" y1="9" y2="9"></line></svg>
+            </div>
+            <p class="text-navy font-semibold text-sm mt-3 leading-snug">Sustainable<br>Results</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="relative">
+        <div class="absolute -inset-4 bg-blue-50 rounded-2xl -z-10"></div>
+        <img src="./index_files/photo-1647427060118-4911c9821b82" alt="Manufacturing automation" class="w-full h-[400px] lg:h-[460px] object-cover rounded-xl shadow-xl">
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SERVICES -->
+<section id="services" class="py-20 lg:py-24 bg-[#f5f7fb]">
+  <div class="max-w-7xl mx-auto px-6 lg:px-10">
+    <div class="text-center mb-14">
+      <p class="text-brandGreen font-semibold tracking-widest text-sm uppercase mb-3">Our Services</p>
+      <h2 class="text-navy text-3xl lg:text-4xl font-bold leading-tight">End-to-End Operational Improvement Solutions</h2>
+    </div>
+
+    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-5">
+      <!-- Service card -->
+      <div class="bg-white rounded-xl p-6 text-center shadow-sm hover:shadow-xl border border-gray-100 transition-all duration-300 hover:-translate-y-1 group flex flex-col">
+        <div class="w-14 h-14 mx-auto flex items-center justify-center rounded-xl bg-blue-50 group-hover:bg-blue-100 transition-colors">
+          <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="factory" aria-hidden="true" class="lucide lucide-factory w-7 h-7 text-brandBlue"><path d="M12 16h.01"></path><path d="M16 16h.01"></path><path d="M3 19a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V8.5a.5.5 0 0 0-.769-.422l-4.462 2.844A.5.5 0 0 1 15 10.5v-2a.5.5 0 0 0-.769-.422L9.77 10.922A.5.5 0 0 1 9 10.5V5a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2z"></path><path d="M8 16h.01"></path></svg>
+        </div>
+        <h3 class="text-navy font-bold text-base mt-4 leading-tight min-h-[48px] flex items-center justify-center">Lean &amp; Operational Excellence</h3>
+        <p class="text-gray-600 text-sm mt-2 leading-relaxed">Eliminate waste and drive operational excellence across your shopfloor.</p>
+      </div>
+
+      <div class="bg-white rounded-xl p-6 text-center shadow-sm hover:shadow-xl border border-gray-100 transition-all duration-300 hover:-translate-y-1 group flex flex-col">
+        <div class="w-14 h-14 mx-auto flex items-center justify-center rounded-xl bg-blue-50 group-hover:bg-blue-100 transition-colors">
+          <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="repeat" aria-hidden="true" class="lucide lucide-repeat w-7 h-7 text-brandBlue"><path d="m17 2 4 4-4 4"></path><path d="M3 11v-1a4 4 0 0 1 4-4h14"></path><path d="m7 22-4-4 4-4"></path><path d="M21 13v1a4 4 0 0 1-4 4H3"></path></svg>
+        </div>
+        <h3 class="text-navy font-bold text-base mt-4 leading-tight min-h-[48px] flex items-center justify-center">Supply Chain &amp; Continuous Improvements</h3>
+        <p class="text-gray-600 text-sm mt-2 leading-relaxed">Optimize supply chain and build a culture of continuous improvement.</p>
+      </div>
+
+      <div class="bg-white rounded-xl p-6 text-center shadow-sm hover:shadow-xl border border-gray-100 transition-all duration-300 hover:-translate-y-1 group flex flex-col">
+        <div class="w-14 h-14 mx-auto flex items-center justify-center rounded-xl bg-blue-50 group-hover:bg-blue-100 transition-colors">
+          <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="package" aria-hidden="true" class="lucide lucide-package w-7 h-7 text-brandBlue"><path d="M11 21.73a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73z"></path><path d="M12 22V12"></path><polyline points="3.29 7 12 12 20.71 7"></polyline><path d="m7.5 4.27 9 5.15"></path></svg>
+        </div>
+        <h3 class="text-navy font-bold text-base mt-4 leading-tight min-h-[48px] flex items-center justify-center">Warehouse &amp; Inventory Optimization</h3>
+        <p class="text-gray-600 text-sm mt-2 leading-relaxed">Optimize inventory movement and storage utilization.</p>
+      </div>
+
+      <div class="bg-white rounded-xl p-6 text-center shadow-sm hover:shadow-xl border border-gray-100 transition-all duration-300 hover:-translate-y-1 group flex flex-col">
+        <div class="w-14 h-14 mx-auto flex items-center justify-center rounded-xl bg-blue-50 group-hover:bg-blue-100 transition-colors">
+          <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="settings" aria-hidden="true" class="lucide lucide-settings w-7 h-7 text-brandBlue"><path d="M9.671 4.136a2.34 2.34 0 0 1 4.659 0 2.34 2.34 0 0 0 3.319 1.915 2.34 2.34 0 0 1 2.33 4.033 2.34 2.34 0 0 0 0 3.831 2.34 2.34 0 0 1-2.33 4.033 2.34 2.34 0 0 0-3.319 1.915 2.34 2.34 0 0 1-4.659 0 2.34 2.34 0 0 0-3.32-1.915 2.34 2.34 0 0 1-2.33-4.033 2.34 2.34 0 0 0 0-3.831A2.34 2.34 0 0 1 6.35 6.051a2.34 2.34 0 0 0 3.319-1.915"></path><circle cx="12" cy="12" r="3"></circle></svg>
+        </div>
+        <h3 class="text-navy font-bold text-base mt-4 leading-tight min-h-[48px] flex items-center justify-center">ERP &amp; Digitalization</h3>
+        <p class="text-gray-600 text-sm mt-2 leading-relaxed">Bridge shopfloor operations with digital systems for visibility.</p>
+      </div>
+
+      <div class="bg-white rounded-xl p-6 text-center shadow-sm hover:shadow-xl border border-gray-100 transition-all duration-300 hover:-translate-y-1 group flex flex-col">
+        <div class="w-14 h-14 mx-auto flex items-center justify-center rounded-xl bg-blue-50 group-hover:bg-blue-100 transition-colors">
+          <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="layout-grid" aria-hidden="true" class="lucide lucide-layout-grid w-7 h-7 text-brandBlue"><rect width="7" height="7" x="3" y="3" rx="1"></rect><rect width="7" height="7" x="14" y="3" rx="1"></rect><rect width="7" height="7" x="14" y="14" rx="1"></rect><rect width="7" height="7" x="3" y="14" rx="1"></rect></svg>
+        </div>
+        <h3 class="text-navy font-bold text-base mt-4 leading-tight min-h-[48px] flex items-center justify-center">Factory Redesign</h3>
+        <p class="text-gray-600 text-sm mt-2 leading-relaxed">Redesign layouts and lines to maximize flow, capacity and efficiency.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CASE STUDIES (marquee) -->
+<section id="case-studies" class="py-20 lg:py-24 bg-navy overflow-hidden">
+  <div class="max-w-7xl mx-auto px-6 lg:px-10">
+    <div class="text-center mb-14">
+      <p class="text-brandGreen font-semibold tracking-widest text-sm uppercase mb-3">Case Studies</p>
+      <h2 class="text-white text-3xl lg:text-4xl font-bold leading-tight">Delivering Measurable Results Across Industries</h2>
+    </div>
+  </div>
+
+  <div class="marquee-mask relative">
+    <div class="marquee-track flex gap-6 px-6" id="case-marquee">
+      <div class="shrink-0 w-[320px] sm:w-[360px] bg-white rounded-xl shadow-xl p-7 flex flex-col">
+        <div class="w-12 h-12 rounded-lg bg-blue-50 flex items-center justify-center">
+          <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="factory" aria-hidden="true" class="lucide lucide-factory w-6 h-6 text-brandBlue"><path d="M12 16h.01"></path><path d="M16 16h.01"></path><path d="M3 19a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V8.5a.5.5 0 0 0-.769-.422l-4.462 2.844A.5.5 0 0 1 15 10.5v-2a.5.5 0 0 0-.769-.422L9.77 10.922A.5.5 0 0 1 9 10.5V5a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2z"></path><path d="M8 16h.01"></path></svg>
+        </div>
+        <h3 class="text-navy font-bold text-lg mt-5 leading-snug">Textile &amp; Apparel Industry</h3>
+        <p class="text-brandBlue text-sm font-medium mt-1">Fabric &amp; Textile</p>
+        <p class="text-gray-600 text-sm leading-relaxed mt-4">Improved production flow and warehouse setup leading to 22% productivity increase.</p>
+      </div>
+      <div class="shrink-0 w-[320px] sm:w-[360px] bg-white rounded-xl shadow-xl p-7 flex flex-col">
+        <div class="w-12 h-12 rounded-lg bg-blue-50 flex items-center justify-center">
+          <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="factory" aria-hidden="true" class="lucide lucide-factory w-6 h-6 text-brandBlue"><path d="M12 16h.01"></path><path d="M16 16h.01"></path><path d="M3 19a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V8.5a.5.5 0 0 0-.769-.422l-4.462 2.844A.5.5 0 0 1 15 10.5v-2a.5.5 0 0 0-.769-.422L9.77 10.922A.5.5 0 0 1 9 10.5V5a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2z"></path><path d="M8 16h.01"></path></svg>
+        </div>
+        <h3 class="text-navy font-bold text-lg mt-5 leading-snug">FMCG &amp; Food Processing Industry</h3>
+        <p class="text-brandBlue text-sm font-medium mt-1">FMCG &amp; Food Processing</p>
+        <p class="text-gray-600 text-sm leading-relaxed mt-4">Reduced production costs by 18% through process optimization and waste reduction.</p>
+      </div>
+      <div class="shrink-0 w-[320px] sm:w-[360px] bg-white rounded-xl shadow-xl p-7 flex flex-col">
+        <div class="w-12 h-12 rounded-lg bg-blue-50 flex items-center justify-center">
+          <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="factory" aria-hidden="true" class="lucide lucide-factory w-6 h-6 text-brandBlue"><path d="M12 16h.01"></path><path d="M16 16h.01"></path><path d="M3 19a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V8.5a.5.5 0 0 0-.769-.422l-4.462 2.844A.5.5 0 0 1 15 10.5v-2a.5.5 0 0 0-.769-.422L9.77 10.922A.5.5 0 0 1 9 10.5V5a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2z"></path><path d="M8 16h.01"></path></svg>
+        </div>
+        <h3 class="text-navy font-bold text-lg mt-5 leading-snug">Electronics Manufacturing Industry</h3>
+        <p class="text-brandBlue text-sm font-medium mt-1">Electronics Manufacturing</p>
+        <p class="text-gray-600 text-sm leading-relaxed mt-4">Implemented MES &amp; traceability systems improving visibility and accuracy by 35%.</p>
+      </div>
+      <div class="shrink-0 w-[320px] sm:w-[360px] bg-white rounded-xl shadow-xl p-7 flex flex-col">
+        <div class="w-12 h-12 rounded-lg bg-blue-50 flex items-center justify-center">
+          <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="factory" aria-hidden="true" class="lucide lucide-factory w-6 h-6 text-brandBlue"><path d="M12 16h.01"></path><path d="M16 16h.01"></path><path d="M3 19a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V8.5a.5.5 0 0 0-.769-.422l-4.462 2.844A.5.5 0 0 1 15 10.5v-2a.5.5 0 0 0-.769-.422L9.77 10.922A.5.5 0 0 1 9 10.5V5a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2z"></path><path d="M8 16h.01"></path></svg>
+        </div>
+        <h3 class="text-navy font-bold text-lg mt-5 leading-snug">Automotive Industry</h3>
+        <p class="text-brandBlue text-sm font-medium mt-1">Automotive Manufacturing</p>
+        <p class="text-gray-600 text-sm leading-relaxed mt-4">Shopfloor layout redesign and line balancing improved throughput by 28%.</p>
+      </div>
+      <div class="shrink-0 w-[320px] sm:w-[360px] bg-white rounded-xl shadow-xl p-7 flex flex-col">
+        <div class="w-12 h-12 rounded-lg bg-blue-50 flex items-center justify-center">
+          <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="factory" aria-hidden="true" class="lucide lucide-factory w-6 h-6 text-brandBlue"><path d="M12 16h.01"></path><path d="M16 16h.01"></path><path d="M3 19a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V8.5a.5.5 0 0 0-.769-.422l-4.462 2.844A.5.5 0 0 1 15 10.5v-2a.5.5 0 0 0-.769-.422L9.77 10.922A.5.5 0 0 1 9 10.5V5a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2z"></path><path d="M8 16h.01"></path></svg>
+        </div>
+        <h3 class="text-navy font-bold text-lg mt-5 leading-snug">Fabrication Industry</h3>
+        <p class="text-brandBlue text-sm font-medium mt-1">Fabrication Industry</p>
+        <p class="text-gray-600 text-sm leading-relaxed mt-4">Space optimization project improved utility of floor space by 32%.</p>
+      </div>
+      <div class="shrink-0 w-[320px] sm:w-[360px] bg-white rounded-xl shadow-xl p-7 flex flex-col">
+        <div class="w-12 h-12 rounded-lg bg-blue-50 flex items-center justify-center">
+          <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="factory" aria-hidden="true" class="lucide lucide-factory w-6 h-6 text-brandBlue"><path d="M12 16h.01"></path><path d="M16 16h.01"></path><path d="M3 19a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V8.5a.5.5 0 0 0-.769-.422l-4.462 2.844A.5.5 0 0 1 15 10.5v-2a.5.5 0 0 0-.769-.422L9.77 10.922A.5.5 0 0 1 9 10.5V5a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2z"></path><path d="M8 16h.01"></path></svg>
+        </div>
+        <h3 class="text-navy font-bold text-lg mt-5 leading-snug">Food Processing Industry</h3>
+        <p class="text-brandBlue text-sm font-medium mt-1">Food Processing</p>
+        <p class="text-gray-600 text-sm leading-relaxed mt-4">Inventory optimization reduced losses and improved on-time dispatch by 25%.</p>
+      </div>
+      <div class="shrink-0 w-[320px] sm:w-[360px] bg-white rounded-xl shadow-xl p-7 flex flex-col">
+        <div class="w-12 h-12 rounded-lg bg-blue-50 flex items-center justify-center">
+          <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="factory" aria-hidden="true" class="lucide lucide-factory w-6 h-6 text-brandBlue"><path d="M12 16h.01"></path><path d="M16 16h.01"></path><path d="M3 19a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V8.5a.5.5 0 0 0-.769-.422l-4.462 2.844A.5.5 0 0 1 15 10.5v-2a.5.5 0 0 0-.769-.422L9.77 10.922A.5.5 0 0 1 9 10.5V5a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2z"></path><path d="M8 16h.01"></path></svg>
+        </div>
+        <h3 class="text-navy font-bold text-lg mt-5 leading-snug">Heavy Engineering Industry</h3>
+        <p class="text-brandBlue text-sm font-medium mt-1">Heavy Engineering</p>
+        <p class="text-gray-600 text-sm leading-relaxed mt-4">Process re-engineering reduced lead times by 30% and improved quality output.</p>
+      </div>
+      <div class="shrink-0 w-[320px] sm:w-[360px] bg-white rounded-xl shadow-xl p-7 flex flex-col">
+        <div class="w-12 h-12 rounded-lg bg-blue-50 flex items-center justify-center">
+          <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="factory" aria-hidden="true" class="lucide lucide-factory w-6 h-6 text-brandBlue"><path d="M12 16h.01"></path><path d="M16 16h.01"></path><path d="M3 19a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V8.5a.5.5 0 0 0-.769-.422l-4.462 2.844A.5.5 0 0 1 15 10.5v-2a.5.5 0 0 0-.769-.422L9.77 10.922A.5.5 0 0 1 9 10.5V5a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2z"></path><path d="M8 16h.01"></path></svg>
+        </div>
+        <h3 class="text-navy font-bold text-lg mt-5 leading-snug">Automotive Components Industry</h3>
+        <p class="text-brandBlue text-sm font-medium mt-1">Automotive Components</p>
+        <p class="text-gray-600 text-sm leading-relaxed mt-4">Lean transformation reduced operational waste by 24% and improved OEE significantly.</p>
+      </div>
+      <div class="shrink-0 w-[320px] sm:w-[360px] bg-white rounded-xl shadow-xl p-7 flex flex-col">
+        <div class="w-12 h-12 rounded-lg bg-blue-50 flex items-center justify-center">
+          <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="factory" aria-hidden="true" class="lucide lucide-factory w-6 h-6 text-brandBlue"><path d="M12 16h.01"></path><path d="M16 16h.01"></path><path d="M3 19a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V8.5a.5.5 0 0 0-.769-.422l-4.462 2.844A.5.5 0 0 1 15 10.5v-2a.5.5 0 0 0-.769-.422L9.77 10.922A.5.5 0 0 1 9 10.5V5a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2z"></path><path d="M8 16h.01"></path></svg>
+        </div>
+        <h3 class="text-navy font-bold text-lg mt-5 leading-snug">Textile &amp; Apparel Industry</h3>
+        <p class="text-brandBlue text-sm font-medium mt-1">Fabric &amp; Textile</p>
+        <p class="text-gray-600 text-sm leading-relaxed mt-4">Improved production flow and warehouse setup leading to 22% productivity increase.</p>
+      </div>
+      <div class="shrink-0 w-[320px] sm:w-[360px] bg-white rounded-xl shadow-xl p-7 flex flex-col">
+        <div class="w-12 h-12 rounded-lg bg-blue-50 flex items-center justify-center">
+          <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="factory" aria-hidden="true" class="lucide lucide-factory w-6 h-6 text-brandBlue"><path d="M12 16h.01"></path><path d="M16 16h.01"></path><path d="M3 19a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V8.5a.5.5 0 0 0-.769-.422l-4.462 2.844A.5.5 0 0 1 15 10.5v-2a.5.5 0 0 0-.769-.422L9.77 10.922A.5.5 0 0 1 9 10.5V5a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2z"></path><path d="M8 16h.01"></path></svg>
+        </div>
+        <h3 class="text-navy font-bold text-lg mt-5 leading-snug">FMCG &amp; Food Processing Industry</h3>
+        <p class="text-brandBlue text-sm font-medium mt-1">FMCG &amp; Food Processing</p>
+        <p class="text-gray-600 text-sm leading-relaxed mt-4">Reduced production costs by 18% through process optimization and waste reduction.</p>
+      </div>
+      <div class="shrink-0 w-[320px] sm:w-[360px] bg-white rounded-xl shadow-xl p-7 flex flex-col">
+        <div class="w-12 h-12 rounded-lg bg-blue-50 flex items-center justify-center">
+          <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="factory" aria-hidden="true" class="lucide lucide-factory w-6 h-6 text-brandBlue"><path d="M12 16h.01"></path><path d="M16 16h.01"></path><path d="M3 19a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V8.5a.5.5 0 0 0-.769-.422l-4.462 2.844A.5.5 0 0 1 15 10.5v-2a.5.5 0 0 0-.769-.422L9.77 10.922A.5.5 0 0 1 9 10.5V5a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2z"></path><path d="M8 16h.01"></path></svg>
+        </div>
+        <h3 class="text-navy font-bold text-lg mt-5 leading-snug">Electronics Manufacturing Industry</h3>
+        <p class="text-brandBlue text-sm font-medium mt-1">Electronics Manufacturing</p>
+        <p class="text-gray-600 text-sm leading-relaxed mt-4">Implemented MES &amp; traceability systems improving visibility and accuracy by 35%.</p>
+      </div>
+      <div class="shrink-0 w-[320px] sm:w-[360px] bg-white rounded-xl shadow-xl p-7 flex flex-col">
+        <div class="w-12 h-12 rounded-lg bg-blue-50 flex items-center justify-center">
+          <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="factory" aria-hidden="true" class="lucide lucide-factory w-6 h-6 text-brandBlue"><path d="M12 16h.01"></path><path d="M16 16h.01"></path><path d="M3 19a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V8.5a.5.5 0 0 0-.769-.422l-4.462 2.844A.5.5 0 0 1 15 10.5v-2a.5.5 0 0 0-.769-.422L9.77 10.922A.5.5 0 0 1 9 10.5V5a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2z"></path><path d="M8 16h.01"></path></svg>
+        </div>
+        <h3 class="text-navy font-bold text-lg mt-5 leading-snug">Automotive Industry</h3>
+        <p class="text-brandBlue text-sm font-medium mt-1">Automotive Manufacturing</p>
+        <p class="text-gray-600 text-sm leading-relaxed mt-4">Shopfloor layout redesign and line balancing improved throughput by 28%.</p>
+      </div>
+      <div class="shrink-0 w-[320px] sm:w-[360px] bg-white rounded-xl shadow-xl p-7 flex flex-col">
+        <div class="w-12 h-12 rounded-lg bg-blue-50 flex items-center justify-center">
+          <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="factory" aria-hidden="true" class="lucide lucide-factory w-6 h-6 text-brandBlue"><path d="M12 16h.01"></path><path d="M16 16h.01"></path><path d="M3 19a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V8.5a.5.5 0 0 0-.769-.422l-4.462 2.844A.5.5 0 0 1 15 10.5v-2a.5.5 0 0 0-.769-.422L9.77 10.922A.5.5 0 0 1 9 10.5V5a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2z"></path><path d="M8 16h.01"></path></svg>
+        </div>
+        <h3 class="text-navy font-bold text-lg mt-5 leading-snug">Fabrication Industry</h3>
+        <p class="text-brandBlue text-sm font-medium mt-1">Fabrication Industry</p>
+        <p class="text-gray-600 text-sm leading-relaxed mt-4">Space optimization project improved utility of floor space by 32%.</p>
+      </div>
+      <div class="shrink-0 w-[320px] sm:w-[360px] bg-white rounded-xl shadow-xl p-7 flex flex-col">
+        <div class="w-12 h-12 rounded-lg bg-blue-50 flex items-center justify-center">
+          <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="factory" aria-hidden="true" class="lucide lucide-factory w-6 h-6 text-brandBlue"><path d="M12 16h.01"></path><path d="M16 16h.01"></path><path d="M3 19a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V8.5a.5.5 0 0 0-.769-.422l-4.462 2.844A.5.5 0 0 1 15 10.5v-2a.5.5 0 0 0-.769-.422L9.77 10.922A.5.5 0 0 1 9 10.5V5a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2z"></path><path d="M8 16h.01"></path></svg>
+        </div>
+        <h3 class="text-navy font-bold text-lg mt-5 leading-snug">Food Processing Industry</h3>
+        <p class="text-brandBlue text-sm font-medium mt-1">Food Processing</p>
+        <p class="text-gray-600 text-sm leading-relaxed mt-4">Inventory optimization reduced losses and improved on-time dispatch by 25%.</p>
+      </div>
+      <div class="shrink-0 w-[320px] sm:w-[360px] bg-white rounded-xl shadow-xl p-7 flex flex-col">
+        <div class="w-12 h-12 rounded-lg bg-blue-50 flex items-center justify-center">
+          <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="factory" aria-hidden="true" class="lucide lucide-factory w-6 h-6 text-brandBlue"><path d="M12 16h.01"></path><path d="M16 16h.01"></path><path d="M3 19a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V8.5a.5.5 0 0 0-.769-.422l-4.462 2.844A.5.5 0 0 1 15 10.5v-2a.5.5 0 0 0-.769-.422L9.77 10.922A.5.5 0 0 1 9 10.5V5a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2z"></path><path d="M8 16h.01"></path></svg>
+        </div>
+        <h3 class="text-navy font-bold text-lg mt-5 leading-snug">Heavy Engineering Industry</h3>
+        <p class="text-brandBlue text-sm font-medium mt-1">Heavy Engineering</p>
+        <p class="text-gray-600 text-sm leading-relaxed mt-4">Process re-engineering reduced lead times by 30% and improved quality output.</p>
+      </div>
+      <div class="shrink-0 w-[320px] sm:w-[360px] bg-white rounded-xl shadow-xl p-7 flex flex-col">
+        <div class="w-12 h-12 rounded-lg bg-blue-50 flex items-center justify-center">
+          <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="factory" aria-hidden="true" class="lucide lucide-factory w-6 h-6 text-brandBlue"><path d="M12 16h.01"></path><path d="M16 16h.01"></path><path d="M3 19a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V8.5a.5.5 0 0 0-.769-.422l-4.462 2.844A.5.5 0 0 1 15 10.5v-2a.5.5 0 0 0-.769-.422L9.77 10.922A.5.5 0 0 1 9 10.5V5a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2z"></path><path d="M8 16h.01"></path></svg>
+        </div>
+        <h3 class="text-navy font-bold text-lg mt-5 leading-snug">Automotive Components Industry</h3>
+        <p class="text-brandBlue text-sm font-medium mt-1">Automotive Components</p>
+        <p class="text-gray-600 text-sm leading-relaxed mt-4">Lean transformation reduced operational waste by 24% and improved OEE significantly.</p>
+      </div></div>
+  </div>
+</section>
+
+<!-- TESTIMONIALS (marquee) -->
+<section id="reviews" class="py-20 lg:py-24 bg-[#f5f7fb] overflow-hidden">
+  <div class="max-w-7xl mx-auto px-6 lg:px-10">
+    <div class="text-center mb-14">
+      <p class="text-brandGreen font-semibold tracking-widest text-sm uppercase mb-3">Client Testimonials</p>
+      <h2 class="text-navy text-3xl lg:text-4xl font-bold">What Our Clients Say</h2>
+    </div>
+  </div>
+
+  <div class="marquee-mask relative">
+    <div class="marquee-track-slow flex gap-6 px-6" id="testimonial-marquee">
+      <div class="shrink-0 w-[320px] sm:w-[380px] bg-white rounded-xl p-7 shadow-sm border border-gray-100 flex flex-col">
+        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="quote" aria-hidden="true" class="lucide lucide-quote w-6 h-6 text-brandBlue"><path d="M16 3a2 2 0 0 0-2 2v6a2 2 0 0 0 2 2 1 1 0 0 1 1 1v1a2 2 0 0 1-2 2 1 1 0 0 0-1 1v2a1 1 0 0 0 1 1 6 6 0 0 0 6-6V5a2 2 0 0 0-2-2z"></path><path d="M5 3a2 2 0 0 0-2 2v6a2 2 0 0 0 2 2 1 1 0 0 1 1 1v1a2 2 0 0 1-2 2 1 1 0 0 0-1 1v2a1 1 0 0 0 1 1 6 6 0 0 0 6-6V5a2 2 0 0 0-2-2z"></path></svg>
+        <p class="text-gray-700 text-[15px] leading-relaxed mt-4 flex-1">Operational visibility improved significantly after implementing shopfloor tracking systems.</p>
+        <div class="mt-5 pt-4 border-t border-gray-100">
+          <p class="text-navy font-semibold text-sm">— Plant Head</p>
+          <p class="text-brandBlue text-sm mt-1">Electronics Manufacturer</p>
+        </div>
+      </div>
+      <div class="shrink-0 w-[320px] sm:w-[380px] bg-white rounded-xl p-7 shadow-sm border border-gray-100 flex flex-col">
+        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="quote" aria-hidden="true" class="lucide lucide-quote w-6 h-6 text-brandBlue"><path d="M16 3a2 2 0 0 0-2 2v6a2 2 0 0 0 2 2 1 1 0 0 1 1 1v1a2 2 0 0 1-2 2 1 1 0 0 0-1 1v2a1 1 0 0 0 1 1 6 6 0 0 0 6-6V5a2 2 0 0 0-2-2z"></path><path d="M5 3a2 2 0 0 0-2 2v6a2 2 0 0 0 2 2 1 1 0 0 1 1 1v1a2 2 0 0 1-2 2 1 1 0 0 0-1 1v2a1 1 0 0 0 1 1 6 6 0 0 0 6-6V5a2 2 0 0 0-2-2z"></path></svg>
+        <p class="text-gray-700 text-[15px] leading-relaxed mt-4 flex-1">Lean practices and process optimization helped us reduce manpower dependency and improve output.</p>
+        <div class="mt-5 pt-4 border-t border-gray-100">
+          <p class="text-navy font-semibold text-sm">— CEO</p>
+          <p class="text-brandBlue text-sm mt-1">FMCG Company</p>
+        </div>
+      </div>
+      <div class="shrink-0 w-[320px] sm:w-[380px] bg-white rounded-xl p-7 shadow-sm border border-gray-100 flex flex-col">
+        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="quote" aria-hidden="true" class="lucide lucide-quote w-6 h-6 text-brandBlue"><path d="M16 3a2 2 0 0 0-2 2v6a2 2 0 0 0 2 2 1 1 0 0 1 1 1v1a2 2 0 0 1-2 2 1 1 0 0 0-1 1v2a1 1 0 0 0 1 1 6 6 0 0 0 6-6V5a2 2 0 0 0-2-2z"></path><path d="M5 3a2 2 0 0 0-2 2v6a2 2 0 0 0 2 2 1 1 0 0 1 1 1v1a2 2 0 0 1-2 2 1 1 0 0 0-1 1v2a1 1 0 0 0 1 1 6 6 0 0 0 6-6V5a2 2 0 0 0-2-2z"></path></svg>
+        <p class="text-gray-700 text-[15px] leading-relaxed mt-4 flex-1">Excellent support in 5S and Kaizen implementation. Our shopfloor culture improved drastically.</p>
+        <div class="mt-5 pt-4 border-t border-gray-100">
+          <p class="text-navy font-semibold text-sm">— Managing Partner</p>
+          <p class="text-brandBlue text-sm mt-1">Refurbished Electronics Manufacturer</p>
+        </div>
+      </div>
+      <div class="shrink-0 w-[320px] sm:w-[380px] bg-white rounded-xl p-7 shadow-sm border border-gray-100 flex flex-col">
+        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="quote" aria-hidden="true" class="lucide lucide-quote w-6 h-6 text-brandBlue"><path d="M16 3a2 2 0 0 0-2 2v6a2 2 0 0 0 2 2 1 1 0 0 1 1 1v1a2 2 0 0 1-2 2 1 1 0 0 0-1 1v2a1 1 0 0 0 1 1 6 6 0 0 0 6-6V5a2 2 0 0 0-2-2z"></path><path d="M5 3a2 2 0 0 0-2 2v6a2 2 0 0 0 2 2 1 1 0 0 1 1 1v1a2 2 0 0 1-2 2 1 1 0 0 0-1 1v2a1 1 0 0 0 1 1 6 6 0 0 0 6-6V5a2 2 0 0 0-2-2z"></path></svg>
+        <p class="text-gray-700 text-[15px] leading-relaxed mt-4 flex-1">Their practical approach helped us identify real issues and implement sustainable solutions.</p>
+        <div class="mt-5 pt-4 border-t border-gray-100">
+          <p class="text-navy font-semibold text-sm">— Plant Head</p>
+          <p class="text-brandBlue text-sm mt-1">Automotive Components Manufacturer</p>
+        </div>
+      </div>
+      <div class="shrink-0 w-[320px] sm:w-[380px] bg-white rounded-xl p-7 shadow-sm border border-gray-100 flex flex-col">
+        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="quote" aria-hidden="true" class="lucide lucide-quote w-6 h-6 text-brandBlue"><path d="M16 3a2 2 0 0 0-2 2v6a2 2 0 0 0 2 2 1 1 0 0 1 1 1v1a2 2 0 0 1-2 2 1 1 0 0 0-1 1v2a1 1 0 0 0 1 1 6 6 0 0 0 6-6V5a2 2 0 0 0-2-2z"></path><path d="M5 3a2 2 0 0 0-2 2v6a2 2 0 0 0 2 2 1 1 0 0 1 1 1v1a2 2 0 0 1-2 2 1 1 0 0 0-1 1v2a1 1 0 0 0 1 1 6 6 0 0 0 6-6V5a2 2 0 0 0-2-2z"></path></svg>
+        <p class="text-gray-700 text-[15px] leading-relaxed mt-4 flex-1">Throughput time reduced and production flow improved significantly with their guidance.</p>
+        <div class="mt-5 pt-4 border-t border-gray-100">
+          <p class="text-navy font-semibold text-sm">— CEO</p>
+          <p class="text-brandBlue text-sm mt-1">Consumer Durables Manufacturer</p>
+        </div>
+      </div>
+      <div class="shrink-0 w-[320px] sm:w-[380px] bg-white rounded-xl p-7 shadow-sm border border-gray-100 flex flex-col">
+        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="quote" aria-hidden="true" class="lucide lucide-quote w-6 h-6 text-brandBlue"><path d="M16 3a2 2 0 0 0-2 2v6a2 2 0 0 0 2 2 1 1 0 0 1 1 1v1a2 2 0 0 1-2 2 1 1 0 0 0-1 1v2a1 1 0 0 0 1 1 6 6 0 0 0 6-6V5a2 2 0 0 0-2-2z"></path><path d="M5 3a2 2 0 0 0-2 2v6a2 2 0 0 0 2 2 1 1 0 0 1 1 1v1a2 2 0 0 1-2 2 1 1 0 0 0-1 1v2a1 1 0 0 0 1 1 6 6 0 0 0 6-6V5a2 2 0 0 0-2-2z"></path></svg>
+        <p class="text-gray-700 text-[15px] leading-relaxed mt-4 flex-1">Best consulting experience with measurable results. Strong understanding of the shopfloor realities.</p>
+        <div class="mt-5 pt-4 border-t border-gray-100">
+          <p class="text-navy font-semibold text-sm">— Managing Director</p>
+          <p class="text-brandBlue text-sm mt-1">Fabrication Company</p>
+        </div>
+      </div>
+      <div class="shrink-0 w-[320px] sm:w-[380px] bg-white rounded-xl p-7 shadow-sm border border-gray-100 flex flex-col">
+        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="quote" aria-hidden="true" class="lucide lucide-quote w-6 h-6 text-brandBlue"><path d="M16 3a2 2 0 0 0-2 2v6a2 2 0 0 0 2 2 1 1 0 0 1 1 1v1a2 2 0 0 1-2 2 1 1 0 0 0-1 1v2a1 1 0 0 0 1 1 6 6 0 0 0 6-6V5a2 2 0 0 0-2-2z"></path><path d="M5 3a2 2 0 0 0-2 2v6a2 2 0 0 0 2 2 1 1 0 0 1 1 1v1a2 2 0 0 1-2 2 1 1 0 0 0-1 1v2a1 1 0 0 0 1 1 6 6 0 0 0 6-6V5a2 2 0 0 0-2-2z"></path></svg>
+        <p class="text-gray-700 text-[15px] leading-relaxed mt-4 flex-1">Their data-driven recommendations transformed our planning and scheduling effectiveness.</p>
+        <div class="mt-5 pt-4 border-t border-gray-100">
+          <p class="text-navy font-semibold text-sm">— COO</p>
+          <p class="text-brandBlue text-sm mt-1">Textile Manufacturer</p>
+        </div>
+      </div>
+      <div class="shrink-0 w-[320px] sm:w-[380px] bg-white rounded-xl p-7 shadow-sm border border-gray-100 flex flex-col">
+        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="quote" aria-hidden="true" class="lucide lucide-quote w-6 h-6 text-brandBlue"><path d="M16 3a2 2 0 0 0-2 2v6a2 2 0 0 0 2 2 1 1 0 0 1 1 1v1a2 2 0 0 1-2 2 1 1 0 0 0-1 1v2a1 1 0 0 0 1 1 6 6 0 0 0 6-6V5a2 2 0 0 0-2-2z"></path><path d="M5 3a2 2 0 0 0-2 2v6a2 2 0 0 0 2 2 1 1 0 0 1 1 1v1a2 2 0 0 1-2 2 1 1 0 0 0-1 1v2a1 1 0 0 0 1 1 6 6 0 0 0 6-6V5a2 2 0 0 0-2-2z"></path></svg>
+        <p class="text-gray-700 text-[15px] leading-relaxed mt-4 flex-1">The team brought hands-on expertise and partnered with us every step of the way.</p>
+        <div class="mt-5 pt-4 border-t border-gray-100">
+          <p class="text-navy font-semibold text-sm">— Director</p>
+          <p class="text-brandBlue text-sm mt-1">Food Processing Company</p>
+        </div>
+      </div>
+      <div class="shrink-0 w-[320px] sm:w-[380px] bg-white rounded-xl p-7 shadow-sm border border-gray-100 flex flex-col">
+        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="quote" aria-hidden="true" class="lucide lucide-quote w-6 h-6 text-brandBlue"><path d="M16 3a2 2 0 0 0-2 2v6a2 2 0 0 0 2 2 1 1 0 0 1 1 1v1a2 2 0 0 1-2 2 1 1 0 0 0-1 1v2a1 1 0 0 0 1 1 6 6 0 0 0 6-6V5a2 2 0 0 0-2-2z"></path><path d="M5 3a2 2 0 0 0-2 2v6a2 2 0 0 0 2 2 1 1 0 0 1 1 1v1a2 2 0 0 1-2 2 1 1 0 0 0-1 1v2a1 1 0 0 0 1 1 6 6 0 0 0 6-6V5a2 2 0 0 0-2-2z"></path></svg>
+        <p class="text-gray-700 text-[15px] leading-relaxed mt-4 flex-1">Operational visibility improved significantly after implementing shopfloor tracking systems.</p>
+        <div class="mt-5 pt-4 border-t border-gray-100">
+          <p class="text-navy font-semibold text-sm">— Plant Head</p>
+          <p class="text-brandBlue text-sm mt-1">Electronics Manufacturer</p>
+        </div>
+      </div>
+      <div class="shrink-0 w-[320px] sm:w-[380px] bg-white rounded-xl p-7 shadow-sm border border-gray-100 flex flex-col">
+        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="quote" aria-hidden="true" class="lucide lucide-quote w-6 h-6 text-brandBlue"><path d="M16 3a2 2 0 0 0-2 2v6a2 2 0 0 0 2 2 1 1 0 0 1 1 1v1a2 2 0 0 1-2 2 1 1 0 0 0-1 1v2a1 1 0 0 0 1 1 6 6 0 0 0 6-6V5a2 2 0 0 0-2-2z"></path><path d="M5 3a2 2 0 0 0-2 2v6a2 2 0 0 0 2 2 1 1 0 0 1 1 1v1a2 2 0 0 1-2 2 1 1 0 0 0-1 1v2a1 1 0 0 0 1 1 6 6 0 0 0 6-6V5a2 2 0 0 0-2-2z"></path></svg>
+        <p class="text-gray-700 text-[15px] leading-relaxed mt-4 flex-1">Lean practices and process optimization helped us reduce manpower dependency and improve output.</p>
+        <div class="mt-5 pt-4 border-t border-gray-100">
+          <p class="text-navy font-semibold text-sm">— CEO</p>
+          <p class="text-brandBlue text-sm mt-1">FMCG Company</p>
+        </div>
+      </div>
+      <div class="shrink-0 w-[320px] sm:w-[380px] bg-white rounded-xl p-7 shadow-sm border border-gray-100 flex flex-col">
+        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="quote" aria-hidden="true" class="lucide lucide-quote w-6 h-6 text-brandBlue"><path d="M16 3a2 2 0 0 0-2 2v6a2 2 0 0 0 2 2 1 1 0 0 1 1 1v1a2 2 0 0 1-2 2 1 1 0 0 0-1 1v2a1 1 0 0 0 1 1 6 6 0 0 0 6-6V5a2 2 0 0 0-2-2z"></path><path d="M5 3a2 2 0 0 0-2 2v6a2 2 0 0 0 2 2 1 1 0 0 1 1 1v1a2 2 0 0 1-2 2 1 1 0 0 0-1 1v2a1 1 0 0 0 1 1 6 6 0 0 0 6-6V5a2 2 0 0 0-2-2z"></path></svg>
+        <p class="text-gray-700 text-[15px] leading-relaxed mt-4 flex-1">Excellent support in 5S and Kaizen implementation. Our shopfloor culture improved drastically.</p>
+        <div class="mt-5 pt-4 border-t border-gray-100">
+          <p class="text-navy font-semibold text-sm">— Managing Partner</p>
+          <p class="text-brandBlue text-sm mt-1">Refurbished Electronics Manufacturer</p>
+        </div>
+      </div>
+      <div class="shrink-0 w-[320px] sm:w-[380px] bg-white rounded-xl p-7 shadow-sm border border-gray-100 flex flex-col">
+        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="quote" aria-hidden="true" class="lucide lucide-quote w-6 h-6 text-brandBlue"><path d="M16 3a2 2 0 0 0-2 2v6a2 2 0 0 0 2 2 1 1 0 0 1 1 1v1a2 2 0 0 1-2 2 1 1 0 0 0-1 1v2a1 1 0 0 0 1 1 6 6 0 0 0 6-6V5a2 2 0 0 0-2-2z"></path><path d="M5 3a2 2 0 0 0-2 2v6a2 2 0 0 0 2 2 1 1 0 0 1 1 1v1a2 2 0 0 1-2 2 1 1 0 0 0-1 1v2a1 1 0 0 0 1 1 6 6 0 0 0 6-6V5a2 2 0 0 0-2-2z"></path></svg>
+        <p class="text-gray-700 text-[15px] leading-relaxed mt-4 flex-1">Their practical approach helped us identify real issues and implement sustainable solutions.</p>
+        <div class="mt-5 pt-4 border-t border-gray-100">
+          <p class="text-navy font-semibold text-sm">— Plant Head</p>
+          <p class="text-brandBlue text-sm mt-1">Automotive Components Manufacturer</p>
+        </div>
+      </div>
+      <div class="shrink-0 w-[320px] sm:w-[380px] bg-white rounded-xl p-7 shadow-sm border border-gray-100 flex flex-col">
+        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="quote" aria-hidden="true" class="lucide lucide-quote w-6 h-6 text-brandBlue"><path d="M16 3a2 2 0 0 0-2 2v6a2 2 0 0 0 2 2 1 1 0 0 1 1 1v1a2 2 0 0 1-2 2 1 1 0 0 0-1 1v2a1 1 0 0 0 1 1 6 6 0 0 0 6-6V5a2 2 0 0 0-2-2z"></path><path d="M5 3a2 2 0 0 0-2 2v6a2 2 0 0 0 2 2 1 1 0 0 1 1 1v1a2 2 0 0 1-2 2 1 1 0 0 0-1 1v2a1 1 0 0 0 1 1 6 6 0 0 0 6-6V5a2 2 0 0 0-2-2z"></path></svg>
+        <p class="text-gray-700 text-[15px] leading-relaxed mt-4 flex-1">Throughput time reduced and production flow improved significantly with their guidance.</p>
+        <div class="mt-5 pt-4 border-t border-gray-100">
+          <p class="text-navy font-semibold text-sm">— CEO</p>
+          <p class="text-brandBlue text-sm mt-1">Consumer Durables Manufacturer</p>
+        </div>
+      </div>
+      <div class="shrink-0 w-[320px] sm:w-[380px] bg-white rounded-xl p-7 shadow-sm border border-gray-100 flex flex-col">
+        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="quote" aria-hidden="true" class="lucide lucide-quote w-6 h-6 text-brandBlue"><path d="M16 3a2 2 0 0 0-2 2v6a2 2 0 0 0 2 2 1 1 0 0 1 1 1v1a2 2 0 0 1-2 2 1 1 0 0 0-1 1v2a1 1 0 0 0 1 1 6 6 0 0 0 6-6V5a2 2 0 0 0-2-2z"></path><path d="M5 3a2 2 0 0 0-2 2v6a2 2 0 0 0 2 2 1 1 0 0 1 1 1v1a2 2 0 0 1-2 2 1 1 0 0 0-1 1v2a1 1 0 0 0 1 1 6 6 0 0 0 6-6V5a2 2 0 0 0-2-2z"></path></svg>
+        <p class="text-gray-700 text-[15px] leading-relaxed mt-4 flex-1">Best consulting experience with measurable results. Strong understanding of the shopfloor realities.</p>
+        <div class="mt-5 pt-4 border-t border-gray-100">
+          <p class="text-navy font-semibold text-sm">— Managing Director</p>
+          <p class="text-brandBlue text-sm mt-1">Fabrication Company</p>
+        </div>
+      </div>
+      <div class="shrink-0 w-[320px] sm:w-[380px] bg-white rounded-xl p-7 shadow-sm border border-gray-100 flex flex-col">
+        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="quote" aria-hidden="true" class="lucide lucide-quote w-6 h-6 text-brandBlue"><path d="M16 3a2 2 0 0 0-2 2v6a2 2 0 0 0 2 2 1 1 0 0 1 1 1v1a2 2 0 0 1-2 2 1 1 0 0 0-1 1v2a1 1 0 0 0 1 1 6 6 0 0 0 6-6V5a2 2 0 0 0-2-2z"></path><path d="M5 3a2 2 0 0 0-2 2v6a2 2 0 0 0 2 2 1 1 0 0 1 1 1v1a2 2 0 0 1-2 2 1 1 0 0 0-1 1v2a1 1 0 0 0 1 1 6 6 0 0 0 6-6V5a2 2 0 0 0-2-2z"></path></svg>
+        <p class="text-gray-700 text-[15px] leading-relaxed mt-4 flex-1">Their data-driven recommendations transformed our planning and scheduling effectiveness.</p>
+        <div class="mt-5 pt-4 border-t border-gray-100">
+          <p class="text-navy font-semibold text-sm">— COO</p>
+          <p class="text-brandBlue text-sm mt-1">Textile Manufacturer</p>
+        </div>
+      </div>
+      <div class="shrink-0 w-[320px] sm:w-[380px] bg-white rounded-xl p-7 shadow-sm border border-gray-100 flex flex-col">
+        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="quote" aria-hidden="true" class="lucide lucide-quote w-6 h-6 text-brandBlue"><path d="M16 3a2 2 0 0 0-2 2v6a2 2 0 0 0 2 2 1 1 0 0 1 1 1v1a2 2 0 0 1-2 2 1 1 0 0 0-1 1v2a1 1 0 0 0 1 1 6 6 0 0 0 6-6V5a2 2 0 0 0-2-2z"></path><path d="M5 3a2 2 0 0 0-2 2v6a2 2 0 0 0 2 2 1 1 0 0 1 1 1v1a2 2 0 0 1-2 2 1 1 0 0 0-1 1v2a1 1 0 0 0 1 1 6 6 0 0 0 6-6V5a2 2 0 0 0-2-2z"></path></svg>
+        <p class="text-gray-700 text-[15px] leading-relaxed mt-4 flex-1">The team brought hands-on expertise and partnered with us every step of the way.</p>
+        <div class="mt-5 pt-4 border-t border-gray-100">
+          <p class="text-navy font-semibold text-sm">— Director</p>
+          <p class="text-brandBlue text-sm mt-1">Food Processing Company</p>
+        </div>
+      </div></div>
+  </div>
+</section>
+
+<!-- CONNECT / FOOTER -->
+<section id="connect" class="relative overflow-hidden">
+  <div class="absolute inset-0 bg-cover bg-center" style="background-image:url(&#39;https://images.unsplash.com/photo-1717386255767-52643970d483?crop=entropy&amp;cs=srgb&amp;fm=jpg&amp;w=1920&amp;q=80&#39;)"></div>
+  <div class="absolute inset-0 bg-navy/95"></div>
+
+  <div class="relative z-10 max-w-7xl mx-auto px-6 lg:px-10 pt-20 pb-10">
+    <div class="grid lg:grid-cols-2 gap-12 lg:gap-16">
+      <div>
+        <p class="text-brandGreen font-semibold tracking-widest text-sm uppercase mb-3">Let's Connect</p>
+        <h2 class="text-white text-3xl lg:text-4xl font-bold leading-tight">Let's Build Smarter Manufacturing Operations</h2>
+        <p class="text-white/80 text-[15px] leading-relaxed mt-5 max-w-xl">
+          Facing production inefficiencies, high manpower costs, inventory losses, or scaling challenges? Let's discuss how we can help transform your operations.
+        </p>
+        <a href="https://wa.me/919035753007" target="_blank" rel="noopener" class="inline-flex items-center gap-3 mt-8 bg-brandGreen hover:bg-[#1ea34e] text-white px-7 py-4 rounded-full font-semibold text-base shadow-lg transition-all duration-200 hover:-translate-y-0.5">
+          <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="message-circle" aria-hidden="true" class="lucide lucide-message-circle w-5 h-5"><path d="M2.992 16.342a2 2 0 0 1 .094 1.167l-1.065 3.29a1 1 0 0 0 1.236 1.168l3.413-.998a2 2 0 0 1 1.099.092 10 10 0 1 0-4.777-4.719"></path></svg>
+          Chat on WhatsApp
+        </a>
+      </div>
+
+      <div class="flex flex-col gap-6 lg:pt-12">
+        <a href="tel:+919035753007" class="flex items-start gap-4 hover:opacity-80 transition-opacity">
+          <div class="w-11 h-11 rounded-full border-2 border-white/30 flex items-center justify-center text-white shrink-0">
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="phone" aria-hidden="true" class="lucide lucide-phone w-5 h-5"><path d="M13.832 16.568a1 1 0 0 0 1.213-.303l.355-.465A2 2 0 0 1 17 15h3a2 2 0 0 1 2 2v3a2 2 0 0 1-2 2A18 18 0 0 1 2 4a2 2 0 0 1 2-2h3a2 2 0 0 1 2 2v3a2 2 0 0 1-.8 1.6l-.468.351a1 1 0 0 0-.292 1.233 14 14 0 0 0 6.392 6.384"></path></svg>
+          </div>
+          <div>
+            <p class="text-white/70 text-sm">Phone</p>
+            <p class="text-white font-medium text-base mt-1">+91 9035753007</p>
+          </div>
+        </a>
+
+        <a href="mailto:connect@floorflowarchitect.in" class="flex items-start gap-4 hover:opacity-80 transition-opacity">
+          <div class="w-11 h-11 rounded-full border-2 border-white/30 flex items-center justify-center text-white shrink-0">
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="mail" aria-hidden="true" class="lucide lucide-mail w-5 h-5"><path d="m22 7-8.991 5.727a2 2 0 0 1-2.009 0L2 7"></path><rect x="2" y="4" width="20" height="16" rx="2"></rect></svg>
+          </div>
+          <div>
+            <p class="text-white/70 text-sm">Email</p>
+            <p class="text-white font-medium text-base mt-1">connect@floorflowarchitect.in</p>
+          </div>
+        </a>
+
+        <div class="flex items-start gap-4">
+          <div class="w-11 h-11 rounded-full border-2 border-white/30 flex items-center justify-center text-white shrink-0">
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="map-pin" aria-hidden="true" class="lucide lucide-map-pin w-5 h-5"><path d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0"></path><circle cx="12" cy="10" r="3"></circle></svg>
+          </div>
+          <div>
+            <p class="text-white/70 text-sm">Location</p>
+            <p class="text-white font-medium text-base mt-1">Bangalore, India</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="border-t border-white/10 mt-16 pt-6 flex flex-col sm:flex-row items-center justify-between gap-4">
+      <p class="text-white/60 text-sm text-center">© <span id="year">2026</span> FloorFlow Architects. All Rights Reserved.</p>
+      <button id="scroll-top" aria-label="Scroll to top" class="w-10 h-10 rounded-full bg-brandBlue hover:bg-[#1d4ed8] text-white flex items-center justify-center shadow-lg transition-colors">
+        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="arrow-up" aria-hidden="true" class="lucide lucide-arrow-up w-4 h-4"><path d="m5 12 7-7 7 7"></path><path d="M12 19V5"></path></svg>
+      </button>
+    </div>
+  </div>
+</section>
+
+<!-- Lucide Icons -->
+<script src="./index_files/lucide.min.js.download"></script>
+<script>
+  // Data
+  const caseStudies = [
+    { company: 'Textile & Apparel Industry',        industry: 'Fabric & Textile',          description: 'Improved production flow and warehouse setup leading to 22% productivity increase.' },
+    { company: 'FMCG & Food Processing Industry',   industry: 'FMCG & Food Processing',    description: 'Reduced production costs by 18% through process optimization and waste reduction.' },
+    { company: 'Electronics Manufacturing Industry',industry: 'Electronics Manufacturing', description: 'Implemented MES & traceability systems improving visibility and accuracy by 35%.' },
+    { company: 'Automotive Industry',               industry: 'Automotive Manufacturing',  description: 'Shopfloor layout redesign and line balancing improved throughput by 28%.' },
+    { company: 'Fabrication Industry',              industry: 'Fabrication Industry',      description: 'Space optimization project improved utility of floor space by 32%.' },
+    { company: 'Food Processing Industry',          industry: 'Food Processing',           description: 'Inventory optimization reduced losses and improved on-time dispatch by 25%.' },
+    { company: 'Heavy Engineering Industry',        industry: 'Heavy Engineering',         description: 'Process re-engineering reduced lead times by 30% and improved quality output.' },
+    { company: 'Automotive Components Industry',    industry: 'Automotive Components',     description: 'Lean transformation reduced operational waste by 24% and improved OEE significantly.' },
+  ];
+
+  const testimonials = [
+    { quote: 'Operational visibility improved significantly after implementing shopfloor tracking systems.', author: 'Plant Head', company: 'Electronics Manufacturer' },
+    { quote: 'Lean practices and process optimization helped us reduce manpower dependency and improve output.', author: 'CEO', company: 'FMCG Company' },
+    { quote: 'Excellent support in 5S and Kaizen implementation. Our shopfloor culture improved drastically.', author: 'Managing Partner', company: 'Refurbished Electronics Manufacturer' },
+    { quote: 'Their practical approach helped us identify real issues and implement sustainable solutions.', author: 'Plant Head', company: 'Automotive Components Manufacturer' },
+    { quote: 'Throughput time reduced and production flow improved significantly with their guidance.', author: 'CEO', company: 'Consumer Durables Manufacturer' },
+    { quote: 'Best consulting experience with measurable results. Strong understanding of the shopfloor realities.', author: 'Managing Director', company: 'Fabrication Company' },
+    { quote: 'Their data-driven recommendations transformed our planning and scheduling effectiveness.', author: 'COO', company: 'Textile Manufacturer' },
+    { quote: 'The team brought hands-on expertise and partnered with us every step of the way.', author: 'Director', company: 'Food Processing Company' },
+  ];
+
+  function caseCard(c) {
+    return `
+      <div class="shrink-0 w-[320px] sm:w-[360px] bg-white rounded-xl shadow-xl p-7 flex flex-col">
+        <div class="w-12 h-12 rounded-lg bg-blue-50 flex items-center justify-center">
+          <i data-lucide="factory" class="w-6 h-6 text-brandBlue"></i>
+        </div>
+        <h3 class="text-navy font-bold text-lg mt-5 leading-snug">${c.company}</h3>
+        <p class="text-brandBlue text-sm font-medium mt-1">${c.industry}</p>
+        <p class="text-gray-600 text-sm leading-relaxed mt-4">${c.description}</p>
+      </div>`;
+  }
+
+  function testimonialCard(t) {
+    return `
+      <div class="shrink-0 w-[320px] sm:w-[380px] bg-white rounded-xl p-7 shadow-sm border border-gray-100 flex flex-col">
+        <i data-lucide="quote" class="w-6 h-6 text-brandBlue"></i>
+        <p class="text-gray-700 text-[15px] leading-relaxed mt-4 flex-1">${t.quote}</p>
+        <div class="mt-5 pt-4 border-t border-gray-100">
+          <p class="text-navy font-semibold text-sm">— ${t.author}</p>
+          <p class="text-brandBlue text-sm mt-1">${t.company}</p>
+        </div>
+      </div>`;
+  }
+
+  // Build marquees (duplicate for seamless loop)
+  const caseHtml = [...caseStudies, ...caseStudies].map(caseCard).join('');
+  document.getElementById('case-marquee').innerHTML = caseHtml;
+
+  const testHtml = [...testimonials, ...testimonials].map(testimonialCard).join('');
+  document.getElementById('testimonial-marquee').innerHTML = testHtml;
+
+  // Year
+  document.getElementById('year').textContent = new Date().getFullYear();
+
+  // Scroll to top
+  document.getElementById('scroll-top').addEventListener('click', () => window.scrollTo({ top: 0, behavior: 'smooth' }));
+
+  // Mobile menu
+  const menuToggle = document.getElementById('menu-toggle');
+  const mobileNav  = document.getElementById('mobile-nav');
+  menuToggle.addEventListener('click', () => mobileNav.classList.toggle('hidden'));
+  document.querySelectorAll('.mobile-link').forEach(l => l.addEventListener('click', () => mobileNav.classList.add('hidden')));
+
+  // Header bg on scroll
+  const header = document.getElementById('site-header');
+  const onScroll = () => header.classList.toggle('header-scrolled', window.scrollY > 30);
+  window.addEventListener('scroll', onScroll); onScroll();
+
+  // Render Lucide icons
+  lucide.createIcons();
+</script>
+
+<script defer="" src="./index_files/v833ccba57c9e4d2798f2e76cebdd09a11778172276447" integrity="sha512-57MDmcccJXYtNnH+ZiBwzC4jb2rvgVCEokYN+L/nLlmO8rfYT/gIpW2A569iJ/3b+0UEasghjuZH/ma3wIs/EQ==" data-cf-beacon="{&quot;version&quot;:&quot;2024.11.0&quot;,&quot;token&quot;:&quot;7f7b0fd8732c4326aae4b9d58d5c514a&quot;,&quot;server_timing&quot;:{&quot;name&quot;:{&quot;cfCacheStatus&quot;:true,&quot;cfEdge&quot;:true,&quot;cfExtPri&quot;:true,&quot;cfL4&quot;:true,&quot;cfOrigin&quot;:true,&quot;cfSpeedBrain&quot;:true},&quot;location_startswith&quot;:null}}" crossorigin="anonymous"></script>
+
+
+</body></html>
